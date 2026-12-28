@@ -12,7 +12,7 @@ Some cancer complications—and some side effects of cancer treatment—can beco
 
 Chemotherapy (and some blood cancers) can temporarily wipe out **neutrophils**, the white blood cells that fight infection. Without them, a minor infection can escalate into fatal **sepsis** within hours.
 - **Red-flag signs:** any fever (commonly **38.0°C / 100.4°F** sustained, or a single reading **≥38.3°C / 101°F**—follow the exact threshold your oncology team gave you), chills/rigors, lightheadedness, rapid breathing, confusion, or sudden severe weakness during or after chemotherapy.
-- **Why fast action matters:** a clear source of infection is found in only about **one-third** of neutropenic fever cases, so emergency teams do **not** wait for culture results—they draw cultures and start broad-spectrum IV antibiotics immediately. Never take fever-reducing medicine to "wait and see" without calling your oncology team or going to the ER.
+- **Why fast action matters:** a clear source of infection is found in only about **one-third** of neutropenic fever cases, so emergency teams do **not** wait for culture results—they draw cultures and start broad-spectrum IV antibiotics immediately. Never take fever-reducing medicine to "wait and see" without calling your oncology team or going to the ER. When chemotherapy damages the gut lining and a neutropenic patient has gastrointestinal symptoms, adult cohort data show higher survival when broad-spectrum antibacterial therapy includes anti-anaerobic coverage ([PMC4162919](https://pmc.ncbi.nlm.nih.gov/articles/PMC4162919/)).
 
 ### Most common pathogens in neutropenic cancer patients
 
@@ -33,7 +33,7 @@ Chemotherapy (and some blood cancers) can temporarily wipe out **neutrophils**, 
 
 Occurs in up to **~10% of patients with advanced cancer** (most commonly breast, lung, kidney, multiple myeloma, and hematologic cancers), driven mainly by tumor secretion of **PTHrP** or bone destruction from metastases.
 - **Red-flag signs:** extreme thirst and frequent urination, severe dehydration, nausea/vomiting, severe constipation, confusion, drowsiness, hallucinations, or coma. Very high calcium (>14 mg/dL) can trigger dangerous heart rhythm disturbances (slow heart rates, heart block, or ventricular arrhythmias).
-- **Diagnostic note:** blood calcium binds to albumin, so clinicians evaluate **ionized calcium** directly or apply the standard albumin correction (**0.8 mg/dL** per 1.0 g/dL change in albumin from 4.0 g/dL—*not* 0.08 mg/dL; see [Accuracy review](../accuracy-review.md)). Emergency care focuses on IV hydration and calcium-lowering therapies managed by physicians.
+- **Diagnostic note:** blood calcium binds to albumin, so clinicians evaluate **ionized calcium** directly or apply the standard albumin correction (**0.8 mg/dL** per 1.0 g/dL change in albumin from 4.0 g/dL—*not* 0.08 mg/dL; see [Accuracy review](../accuracy-review.md)). Emergency care focuses on IV hydration and physician-managed calcium-lowering therapies (such as IV bisphosphonates, and **denosumab** when hypercalcemia persists or relapses despite bisphosphonates, [PMC3776443](https://pmc.ncbi.nlm.nih.gov/articles/PMC3776443/)).
 
 ## 3. Malignant spinal cord compression
 
@@ -79,7 +79,7 @@ A tumor blocks the small or large intestine (colorectal cancer accounts for roug
 
 - **Airway obstruction** from head, neck, or chest tumors (noisy breathing/stridor, severe trouble swallowing saliva)
 - **Severe uncontrolled bleeding** (vomiting blood, coughing blood, heavy rectal or vaginal bleeding)
-- **Tumor lysis syndrome** (rapid breakdown of fast-growing blood cancers after starting treatment, causing dangerous potassium/phosphate/uric acid spikes and kidney failure)
+- **Tumor lysis syndrome (TLS):** rapid breakdown of cancer cells releasing dangerous levels of potassium, phosphate, and uric acid that can cause acute kidney failure and fatal heart arrhythmias. Historically seen mostly in fast-growing blood cancers, TLS is now recognized across a wider range of **solid tumors** as systemic therapies have become more potent ([PMC3544586](https://pmc.ncbi.nlm.nih.gov/articles/PMC3544586/)).
 
 ---
 

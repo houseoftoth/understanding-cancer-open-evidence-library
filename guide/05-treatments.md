@@ -35,7 +35,7 @@
 ### 5. Targeted therapy (updated past the 2010–2015 textbook era)
 Targeted drugs block specific mutated proteins, signaling pathways, blood-vessel signals, or DNA-repair vulnerabilities inside cancer cells. **Important correction:** targeted drugs are *not* side-effect-free—they still affect normal tissues that use those same pathways.
 
-Major proven classes today include:
+A landmark real-world example of what molecular matching can do is chronic myeloid leukemia (CML): across 1,569 patients tracked from 1965 onward, survival improved dramatically once BCR-ABL–targeted therapy (**imatinib**) became standard ([PMID 22228624](https://pubmed.ncbi.nlm.nih.gov/22228624/)). Major proven targeted classes today include:
 - **EGFR inhibitors:** third-generation inhibitors such as **osimertinib** overcome the *EGFR* T790M resistance mutation and are standard of care in *EGFR*-mutant non-small-cell lung cancer (replacing older first/second-generation drugs for many patients).
 - **KRAS G12C inhibitors:** once thought "undruggable," direct KRAS G12C inhibitors (**sotorasib**, **adagrasib**) are now FDA-approved for *KRAS* G12C–mutant lung cancer and in combinations for colorectal cancer.
 - **BRAF and MEK inhibitors:** proven in *BRAF* V600–mutant melanoma, lung, and other cancers (combining BRAF + MEK delays resistance).

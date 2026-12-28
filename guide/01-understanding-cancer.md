@@ -41,7 +41,7 @@ To survive and spread, cancers typically acquire several hallmark abilities:
 **From supplied excerpts (checked):**
 
 A solid tumor is not just a ball of cancer cells. It builds a supportive neighborhood—the **tumor microenvironment (TME)**—that helps it grow, spread, and resist drugs:
-- **Extracellular matrix (ECM):** the protein scaffolding around cells. Tumors often stiffen and remodel this matrix, creating a physical barrier that raises fluid pressure and blocks chemotherapy from reaching deep inside the tumor.
+- **Extracellular matrix (ECM):** the protein scaffolding around cells. Tumors stiffen and reorganize stromal collagen fibers—free PMC full-text studies show that high stromal collagen density directly promotes mammary tumor initiation and progression ([PMC2386807](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386807/)) and collagen alignment at the tumor boundary facilitates local invasion ([PMC1781458](https://pmc.ncbi.nlm.nih.gov/articles/PMC1781458/)). Stiffened ECM also raises fluid pressure and blocks chemotherapy from reaching deep inside the tumor.
 - **Cancer-associated fibroblasts (CAFs):** hijacked structural cells that secrete growth factors and chemical signals (like the chemokine **CXCL12**) that fuel tumor growth and blood vessel formation.
 - **Hijacked immune and blood cells:** myeloid-derived suppressor cells (**MDSCs**) and tumor-associated macrophages actively suppress cancer-killing T cells, while **platelets** can coat circulating tumor cells in the bloodstream to shield them from immune attack and help them lodge in new organs.
 
