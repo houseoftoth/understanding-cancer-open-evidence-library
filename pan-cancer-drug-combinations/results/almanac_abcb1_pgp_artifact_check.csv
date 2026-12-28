@@ -1,0 +1,16 @@
+drug_A,drug_B,n_all_expr,n_ABCB1_low,mean_score_ABCB1_low,pct_kill_ABCB1_low,n_ABCB1_high,mean_score_ABCB1_high
+Valrubicin,Vorinostat,40,28,15.3,100.0,12,14.19
+Clofarabine,Bortezomib,45,32,13.2,90.6,13,11.05
+Plicamycin,Gefitinib,45,32,10.88,59.4,13,8.48
+Plicamycin,Vismodegib,45,32,10.85,68.8,13,10.12
+Plicamycin,Valrubicin,41,30,12.32,93.3,11,7.2
+Valrubicin,Everolimus,36,24,8.94,87.5,12,7.94
+Valrubicin,Bortezomib,39,28,9.54,96.4,11,12.38
+Vorinostat,Exemestane,45,32,7.15,53.1,13,9.09
+Tretinoin,Paclitaxel,42,29,20.17,65.5,13,13.11
+Bortezomib,Erlotinib hydrochloride,45,32,16.74,96.9,13,10.78
+Fulvestrant,Everolimus,44,31,10.71,3.2,13,9.55
+Azacitidine,Cabazitaxel,44,31,5.07,35.5,13,7.34
+Vinblastine sulfate,Vismodegib,45,32,13.51,43.8,13,12.38
+Paclitaxel,Celecoxib,42,29,16.15,55.2,13,10.24
+Plicamycin,Mitoxantrone,45,32,14.01,81.2,13,10.81

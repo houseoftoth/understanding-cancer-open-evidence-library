@@ -20,6 +20,7 @@
   - [Pancreatic Cancer (PDAC) Weak-Spots & Candidate Treatments Study](pancreatic-cancer-study/README.md) (DepMap 24Q4 CRISPR, PRISM 24Q2, Sanger GDSC1/GDSC2, Human Protein Atlas + GTEx safety, TCGA-PAAD, ClinicalTrials.gov)
   - [Selected Cancer Research: Vaccine, Gene Editing, and Two Overlooked Drugs](selected-cancer-research/README.md) (KRAS G12R self-match safety screen, seven-target vaccine and gene-editing proposal, AZD8330 and TAK-733 cell-line screen)
   - [Shared Weaknesses Across Cancers](shared-cancer-weaknesses/README.md) (mesenchymal-state dependencies across 20 solid tumor types, backup-gene weaknesses, healthy-tissue RNA check, and drug results compared across screens)
+  - [Pan-Cancer Drug Combinations: Targeting Both Tumor Bulk and Treatment-Surviving Cells](pan-cancer-drug-combinations/README.md) (16 distinct, novelty-audited combinations across NCI ALMANAC measured synergy, PRISM 24Q2 two-state pairs, and 3-part biomedical/immunotherapy/delivery hypotheses)
   - [Pan-Cancer Survival Epistasis Audit & Pediatric/AYA Actionable Gap Study](analysis/README.md) (4 public cBioPortal cohorts, 66,324 sequenced samples, full Python code & figures)
 - **Want to check our sources, errors caught, or suggest a fix?** Read [accuracy-review.md](accuracy-review.md), [references.md](references.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -48,6 +49,10 @@ Throughout the guide, claims are labeled so you can tell proven care apart from 
 ---
 
 ## What is inside every file
+
+### `pan-cancer-drug-combinations/` — Pan-cancer drug combination discovery & novelty audit
+- [pan-cancer-drug-combinations/README.md](pan-cancer-drug-combinations/README.md) — Plain-English computational study ranking 16 distinct, plausibly novel drug combinations (all with 0 registered clinical trials) across NCI ALMANAC (2.59M solid-tumor combination measurements, ABCB1-low verified), PRISM 24Q2 two-state complementary pairs, HPA/GTEx healthy-organ safety, and untested 3-part biomedical, immunotherapy, and tumor-selective delivery hypotheses
+- [pan-cancer-drug-combinations/scripts/](pan-cancer-drug-combinations/scripts/) & [pan-cancer-drug-combinations/results/](pan-cancer-drug-combinations/results/) — Reproducible Python scripts and derived CSV summary tables
 
 ### `pancreatic-cancer-study/` — Pancreatic cancer (PDAC) treatment-candidate study
 - [pancreatic-cancer-study/README.md](pancreatic-cancer-study/README.md) — Plain-English computational study combining DepMap 24Q4 CRISPR (45 PDAC vs. 1,131 other cancers), Broad PRISM 24Q2 (6,791 compounds), Sanger GDSC1/GDSC2, Human Protein Atlas + GTEx normal-tissue safety, TCGA-PAAD patient tumors, and ClinicalTrials.gov verification, plus a concrete wet-lab validation plan

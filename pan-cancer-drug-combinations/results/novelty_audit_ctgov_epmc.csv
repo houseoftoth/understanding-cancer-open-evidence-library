@@ -1,0 +1,24 @@
+id,category,combination,ctgov_trials,ctgov_sample,epmc_papers,epmc_sample
+C01,Pharmaceutical (ALMANAC Synergy),Valrubicin + Vorinostat,0,,51,"40081304,41025936,39944135"
+C02,Pharmaceutical (ALMANAC Synergy),Plicamycin (Mithramycin) + Valrubicin,0,,42,"43187961,38947816,39944135"
+C03,Pharmaceutical (ALMANAC Synergy),Plicamycin (Mithramycin) + Vismodegib,0,,39,"38927954,40904706,40869407"
+C04,Pharmaceutical (ALMANAC Synergy),Plicamycin (Mithramycin) + Gefitinib,0,,124,"42263596,39939830,40771851"
+C05,Pharmaceutical (ALMANAC Synergy),Clofarabine + Bortezomib,6,"NCT03117751,NCT02518750,NCT02551718",504,"41826558,41208707,41141473"
+C06,Pharmaceutical (ALMANAC Synergy),Valrubicin + Everolimus,0,,71,"42194790,41635525,42245927"
+C07,Pharmaceutical (ALMANAC Synergy),Vinblastine + Vismodegib,1,NCT02788201,169,"42286854,42137218,38791957"
+C08,Pharmaceutical (ALMANAC Synergy),Azacitidine + Cabazitaxel,1,NCT02551718,148,"42324597,41995563,41787483"
+C09,Pharmaceutical (ALMANAC Synergy),Vorinostat + Exemestane,4,"NCT01153672,NCT01655004,NCT02788201",372,"42871557,42883867,42948510"
+C10,Pharmaceutical (ALMANAC Synergy),Tretinoin (ATRA) + Paclitaxel,15,"NCT03878524,NCT03022162,NCT02551718",2497,"43193690,42450249,41725206"
+C11,Pharmaceutical (ALMANAC Synergy),Bortezomib + Erlotinib,7,"NCT00895687,NCT03878524,NCT02551718",2638,"42304445,43218509,42412833"
+C12,Two-State Pharmaceutical (PRISM),Pitavastatin + Neratinib (or Sapitinib / Afatinib),0,,79,"43106959,42906825,41928861"
+C13,Two-State Pharmaceutical + Immuno (PRISM),UNC2025 (MERTK inhibitor) + MRS-1220 (A3 Adenosine Antagonist),0,,0,
+C14,Two-State Pharmaceutical + Immuno (PRISM),Pemigatinib (FGFR1-3) + MRS-1220 (A3 Adenosine Antagonist),1,NCT04591431,0,
+C15,Two-State Pharmaceutical (PRISM),MK-0429 (Integrin av) + Taselisib (PI3Ka),0,,0,
+C16,Two-State Pharmaceutical (PRISM),MK-0429 (Integrin av) + Spironolactone,0,,0,
+C17,Two-State Pharmaceutical (PRISM),Simvastatin (or Pitavastatin) + MRS-1220 (A3 Adenosine Antagonist),0,,3,"20442815,PMC1910589,PMC7163973"
+C18,Two-State Pharmaceutical (PRISM),BNC105 + Neratinib (or Mobocertinib / Afatinib),0,,3,"37111759,34040699,32626705"
+C19,Two-State Pharmaceutical (PRISM),L-778123 (FTI/GGTI) + Ibrutinib,0,,2,"41697185,27896224"
+C20,3-Part Epigenetic + Metabolic + Immunotherapy,Decitabine (or Azacitidine) + Pitavastatin + Anti-PD-1,0,,25,"41303305,42955439,43120537"
+C21,3-Part Immunotherapy + Two-State,UNC2025 (MERTK) + Afatinib/Neratinib + Anti-PD-1,0,,17,"41857730,42116648,40242601"
+C22,Tumor-Selective Delivery + Epigenetic + Immuno,RGD/Albumin-Targeted Valrubicin Nanoparticle + Vorinostat + IL-15/Anti-PD-1,0,,13,"43101442,39944135,38965194"
+C23,PDAC Dual-Subtype Biomedical (PROTAC + Vaccine),Tumor-Targeted GRK2 PROTAC + DOCK5/KRAS G12D-V Safe Neoantigen Vaccine (excluding G12R),0,,11,"38226170,36656428,43176195"

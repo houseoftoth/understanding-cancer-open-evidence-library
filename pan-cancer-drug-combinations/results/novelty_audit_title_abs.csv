@@ -1,0 +1,15 @@
+combination,epmc_title_abs_hits,sample_ids
+Valrubicin + Vorinostat,1,40081304
+Plicamycin + Valrubicin,0,
+Plicamycin + Vismodegib,0,
+Plicamycin + Gefitinib,2,"27268079,29247669"
+Valrubicin + Everolimus,0,
+Pitavastatin + Neratinib/Sapitinib/Afatinib,1,19536362
+UNC2025 + MRS-1220,0,
+Pemigatinib + MRS-1220,0,
+MK-0429 + Taselisib,0,
+MK-0429 + Spironolactone,0,
+Simvastatin/Pitavastatin + MRS-1220,0,
+BNC105 + Neratinib/Afatinib,0,
+Decitabine/Azacitidine + Pitavastatin + PD-1,7,"42893198,PPR1109650,19557204"
+UNC2025 + Afatinib/Neratinib,0,
