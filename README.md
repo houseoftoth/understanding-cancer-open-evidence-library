@@ -16,6 +16,7 @@
 - **Looking for prevention, screening, diet, or lifestyle guidance?** Read [3. Prevention and screening](guide/03-prevention-and-screening.md) and [8. Lifestyle and nutrition](guide/08-lifestyle-and-nutrition.md).
 - **Interested in childhood, teen, and young adult cancer or AI research?** Read [10. Children, adolescents, and young adults](guide/10-children-and-young-adults.md).
 - **Want original, reproducible cancer data analysis?**
+  - [DOCK5 Pancreatic Cancer Target Follow-Up Study](dock5-pancreatic-cancer-study/README.md) (DepMap 24Q4 CRISPR, Project Achilles RNAi, CPTAC-PDAC proteomics, TCGA-PAAD, QCMG, Open Targets, ChEMBL, PDB 7DPA/8ZJ2)
   - [Pancreatic Cancer (PDAC) Weak-Spots & Candidate Treatments Study](pancreatic-cancer-study/README.md) (DepMap 24Q4 CRISPR, PRISM 24Q2, Sanger GDSC1/GDSC2, Human Protein Atlas + GTEx safety, TCGA-PAAD, ClinicalTrials.gov)
   - [Pan-Cancer Survival Epistasis Audit & Pediatric/AYA Actionable Gap Study](analysis/README.md) (4 public cBioPortal cohorts, 66,324 sequenced samples, full Python code & figures)
 - **Want to check our sources, errors caught, or suggest a fix?** Read [accuracy-review.md](accuracy-review.md), [references.md](references.md), and [CONTRIBUTING.md](CONTRIBUTING.md).

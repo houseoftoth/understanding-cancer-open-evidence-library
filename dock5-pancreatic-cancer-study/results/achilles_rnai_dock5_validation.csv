@@ -1,0 +1,217 @@
+ach_name,clean,ModelID,disease,is_pdac,rnai_std_val,rnai_essential_hit,crispr_dock5
+HS683,HS683,ACH-000067,Diffuse Glioma,False,,False,-0.15862572459123522
+JHESOAD1,JHESOAD1,ACH-000216,Esophagogastric Adenocarcinoma,False,,False,-0.12382455966311394
+OV7,OV7,ACH-000688,Ovarian Epithelial Tumor,False,,False,-0.4780696666554702
+HT1197,HT1197,ACH-000547,Bladder Urothelial Carcinoma,False,,False,-0.2690989287329979
+DKMG,DKMG,ACH-000244,Diffuse Glioma,False,,False,-0.05365919468304627
+MCF7,MCF7,ACH-000019,Invasive Breast Carcinoma,False,,False,-0.1621960527489285
+OPM2,OPM2,ACH-000024,Mature B-Cell Neoplasms,False,,False,0.01032112033434815
+HCC1395,HCC1395,ACH-000699,Invasive Breast Carcinoma,False,,False,0.007923447078195173
+OVISE,OVISE,ACH-000527,Ovarian Epithelial Tumor,False,,False,0.025322758798888928
+NCIH196,NCIH196,ACH-000752,SMARCA4-deficient undifferentiated tumor,False,,False,
+PANC0327,PANC0327,ACH-000139,Pancreatic Adenocarcinoma,True,,False,-0.05700998471047051
+SNUC1,SNUC1,ACH-000722,Colorectal Adenocarcinoma,False,,False,0.14234523862022358
+AGS,AGS,ACH-000880,Esophagogastric Adenocarcinoma,False,-1.1231,True,-0.5166394026058531
+ASPC1,ASPC1,ACH-000222,Pancreatic Adenocarcinoma,True,-1.37445,True,-0.9449832103455955
+HCC2218,HCC2218,ACH-000755,Breast Ductal Carcinoma In Situ,False,,False,
+C32,C32,ACH-000580,Melanoma,False,,False,-0.10115355959931772
+NCIH1975,NCIH1975,ACH-000587,Non-Small Cell Lung Cancer,False,,False,0.01351422607327861
+SKCO1,SKCO1,ACH-000400,Colorectal Adenocarcinoma,False,,False,
+697,697,ACH-000070,B-Lymphoblastic Leukemia/Lymphoma,False,,False,0.16297563846234753
+SJSA1,SJSA1,ACH-000748,Osteosarcoma,False,,False,0.05616062521849169
+HL60,HL60,ACH-000002,Acute Myeloid Leukemia,False,,False,
+SKRC20,SKRC20,,Unknown,False,,False,
+OCIAML2,OCIAML2,ACH-000113,Acute Myeloid Leukemia,False,,False,0.0812422868719174
+LS411N,LS411N,ACH-000985,Colorectal Adenocarcinoma,False,,False,-0.048601394246349454
+KALS1,KALS1,ACH-000231,Diffuse Glioma,False,,False,0.03455066731005954
+CORL23,CORL23,ACH-000662,Non-Small Cell Lung Cancer,False,,False,0.09972767526684709
+MV411,MV411,ACH-000045,Acute Myeloid Leukemia,False,,False,0.15204396163392214
+LNZ308,LNZ308,ACH-000760,Diffuse Glioma,False,,False,-0.07605881934946146
+HCC1954,HCC1954,ACH-000859,Breast Ductal Carcinoma In Situ,False,,False,-0.32496115400654946
+LN229,LN229,ACH-000595,Diffuse Glioma,False,,False,-0.021557083320131648
+PSN1,PSN1,ACH-000320,Pancreatic Adenocarcinoma,True,,False,-0.015194285481104491
+NCIH661,NCIH661,ACH-000853,Non-Small Cell Lung Cancer,False,,False,-0.018859286207114564
+SKOV3,SKOV3,ACH-000811,Ovarian Epithelial Tumor,False,,False,-0.06595566808135939
+NCIH508,NCIH508,ACH-000360,Colorectal Adenocarcinoma,False,,False,
+SW1417,SW1417,ACH-000236,Colorectal Adenocarcinoma,False,,False,
+SF295,SF295,ACH-000376,Diffuse Glioma,False,,False,-0.0007489665388896866
+NOMO1,NOMO1,ACH-000168,Acute Myeloid Leukemia,False,,False,0.10204189114422099
+HCT116,HCT116,ACH-000971,Colorectal Adenocarcinoma,False,,False,-0.1288056462378561
+KNS81,KNS81,ACH-000479,Diffuse Glioma,False,,False,-0.6280775056355989
+TOV112D,TOV112D,ACH-000048,Ovarian Epithelial Tumor,False,,False,-0.050818763006258406
+A673,A673,ACH-000052,Ewing Sarcoma,False,,False,-0.05537013149640863
+TE10,TE10,ACH-000318,Esophageal Squamous Cell Carcinoma,False,,False,-0.021196888508971848
+EWS502,EWS502,ACH-000279,Ewing Sarcoma,False,,False,0.016631222059374423
+SKNO1,SKNO1,ACH-001656,Acute Myeloid Leukemia,False,,False,-0.04177487113961417
+MONOMAC1,MONOMAC1,ACH-001129,Acute Myeloid Leukemia,False,,False,0.025548979573042557
+MONOMAC6,MONOMAC6,ACH-000006,Acute Myeloid Leukemia,False,,False,
+SNUC2A,SNUC2A,ACH-000967,Colorectal Adenocarcinoma,False,-1.51137,True,
+F36P,F36P,ACH-000487,Myelodysplastic Syndromes,False,,False,-0.016553353622186365
+NCIH441,NCIH441,ACH-000638,Non-Small Cell Lung Cancer,False,,False,0.12226267078825107
+KMS12BM,KMS12BM,ACH-000380,Mature B-Cell Neoplasms,False,,False,
+CAOV3,CAOV3,ACH-000713,Ovarian Epithelial Tumor,False,,False,0.14763092060550326
+COLO741,COLO741,ACH-000582,Melanoma,False,,False,
+SW480,SW480,ACH-000842,Colorectal Adenocarcinoma,False,,False,
+HCC1187,HCC1187,ACH-000111,Invasive Breast Carcinoma,False,,False,-0.029171247875622683
+LN235,LN235,ACH-000591,Diffuse Glioma,False,,False,-0.0775288903780525
+OVCAR4,OVCAR4,ACH-000617,Ovarian Epithelial Tumor,False,,False,
+CFPAC1,CFPAC1,ACH-000138,Pancreatic Adenocarcinoma,True,-1.26925,True,-0.8634211754909178
+CADOES1,CADOES1,ACH-000210,Ewing Sarcoma,False,1.10283,False,0.026921668957568645
+HEYA8,HEYA8,ACH-000542,Ovarian Epithelial Tumor,False,,False,-0.3771146582328018
+COLO205,COLO205,ACH-001039,Colorectal Adenocarcinoma,False,,False,0.015735806379960304
+A172,A172,ACH-000558,Diffuse Glioma,False,,False,-0.2658577659328679
+RT112,RT112,ACH-000473,Bladder Urothelial Carcinoma,False,,False,-0.08195271660653548
+CAL120,CAL120,ACH-000212,Invasive Breast Carcinoma,False,,False,-0.29532817412681034
+RMUGS,RMUGS,ACH-000701,Ovarian Epithelial Tumor,False,,False,-0.1483616886983803
+KYSE450,KYSE450,ACH-000865,Esophageal Squamous Cell Carcinoma,False,,False,-0.24325922125221036
+QGP1,QGP1,ACH-000347,Pancreatic Neuroendocrine Tumor,False,,False,
+EFE184,EFE184,ACH-000435,Endometrial Carcinoma,False,,False,-0.04108214104110411
+MDAMB453,MDAMB453,ACH-000910,Invasive Breast Carcinoma,False,,False,0.08190075175535685
+MIAPACA2,MIAPACA2,ACH-000601,Pancreatic Adenocarcinoma,True,,False,-0.015217524941751007
+KP2,KP2,ACH-000281,Pancreatic Adenocarcinoma,True,-2.03626,True,-1.1682965126855074
+COV434,COV434,ACH-000123,Ovarian Epithelial Tumor,False,,False,0.017324189792672917
+KP4,KP4,ACH-000265,Pancreatic Adenocarcinoma,True,,False,-0.057038998602138145
+A1207,A1207,ACH-000283,Diffuse Glioma,False,,False,
+K562,K562,ACH-000551,Myeloproliferative Neoplasms,False,,False,0.0054819168320944245
+KYSE510,KYSE510,ACH-000824,Esophageal Squamous Cell Carcinoma,False,,False,-0.04996742526676557
+KURAMOCHI,KURAMOCHI,ACH-000524,Ovarian Epithelial Tumor,False,,False,-0.034889767965100946
+U178,U178,ACH-000208,Diffuse Glioma,False,,False,0.04037590151461409
+C2BBE1,C2BBE1,ACH-000009,Colorectal Adenocarcinoma,False,,False,-0.4011302767509617
+EW8,EW8,ACH-000499,Ewing Sarcoma,False,,False,-0.14366355774112308
+HCC70,HCC70,ACH-000668,Invasive Breast Carcinoma,False,,False,0.10611866112666171
+NCIH2452,NCIH2452,ACH-000092,Pleural Mesothelioma,False,,False,-0.039284347754406396
+BT20,BT20,ACH-000536,Invasive Breast Carcinoma,False,,False,
+MM1S,MM1S,ACH-000763,Mature B-Cell Neoplasms,False,,False,-0.04056582525061252
+SU8686,SU8686,ACH-000114,Pancreatic Adenocarcinoma,True,-1.81544,True,-0.7164863201793621
+TE15,TE15,ACH-000353,Esophageal Squamous Cell Carcinoma,False,,False,
+NCIH2122,NCIH2122,ACH-000311,Non-Small Cell Lung Cancer,False,1.50411,False,-0.3209481873915182
+SW1783,SW1783,ACH-000883,Diffuse Glioma,False,1.30278,False,
+HPAFII,HPAFII,ACH-000094,Pancreatic Adenocarcinoma,True,-1.61975,True,-0.5841967499937868
+PANC0813,PANC0813,ACH-000417,Pancreatic Adenocarcinoma,True,-1.24293,True,-0.7654253934543642
+SLR23,SLR23,ACH-000246,Renal Cell Carcinoma,False,,False,0.09674411280611353
+SLR20,SLR20,ACH-000127,Bladder Urothelial Carcinoma,False,,False,-0.04651020040523747
+SLR21,SLR21,ACH-000016,Renal Cell Carcinoma,False,,False,
+CH157MN,CH157MN,ACH-000025,Meningothelial Tumor,False,,False,-0.11761289055616257
+SLR24,SLR24,ACH-000272,Renal Cell Carcinoma,False,,False,-0.17759446866266182
+SLR25,SLR25,ACH-000300,Renal Cell Carcinoma,False,,False,
+RS411,RS411,ACH-000874,B-Lymphoblastic Leukemia/Lymphoma,False,,False,-0.06030254290274995
+LOVO,LOVO,ACH-000950,Colorectal Adenocarcinoma,False,,False,-0.20518235547145725
+LN428,LN428,ACH-000455,Diffuse Glioma,False,,False,0.05841551261552838
+A204,A204,ACH-000201,Rhabdoid Cancer,False,,False,
+TCCSUP,TCCSUP,ACH-000720,Bladder Urothelial Carcinoma,False,,False,-0.12451948091352026
+AML193,AML193,ACH-000557,Acute Myeloid Leukemia,False,,False,0.047507780111597175
+KASUMI1,KASUMI1,ACH-000263,Acute Myeloid Leukemia,False,,False,-0.0208401713632822
+KYSE150,KYSE150,ACH-000855,Esophageal Squamous Cell Carcinoma,False,,False,-0.0955912080485507
+HUTU80,HUTU80,ACH-000538,Small Bowel Cancer,False,,False,
+OVCAR8,OVCAR8,ACH-000696,Ovarian Epithelial Tumor,False,,False,0.03636969065239565
+TC71,TC71,ACH-000424,Ewing Sarcoma,False,,False,-0.06813287507655261
+CAL51,CAL51,ACH-000856,Invasive Breast Carcinoma,False,,False,-0.0653421683735699
+SF126,SF126,ACH-000609,Diffuse Glioma,False,,False,-0.009925723397680122
+MOLM13,MOLM13,ACH-000362,Acute Myeloid Leukemia,False,1.25252,False,-0.044800974116137565
+GB1,GB1,ACH-000738,Diffuse Glioma,False,,False,-0.01738522662158344
+HLF,HLF,ACH-000393,Hepatocellular Carcinoma,False,,False,-0.2227024623450614
+A549,A549,ACH-000681,Non-Small Cell Lung Cancer,False,,False,-0.5168898081533959
+LK2,LK2,ACH-000769,Non-Small Cell Lung Cancer,False,,False,-0.009873610910850636
+LN382,LN382,ACH-000215,Diffuse Glioma,False,,False,0.005115471001451211
+LN319,LN319,ACH-000128,Diffuse Glioma,False,,False,0.019937188830062708
+OCIAML5,OCIAML5,ACH-000065,Acute Myeloid Leukemia,False,,False,
+CAOV4,CAOV4,ACH-000103,Ovarian Epithelial Tumor,False,,False,0.020719261146839474
+LN464,LN464,ACH-000676,Diffuse Glioma,False,,False,0.022716854903984424
+COLO704,COLO704,ACH-001042,Endometrial Carcinoma,False,,False,
+OCIAML3,OCIAML3,ACH-000336,Acute Myeloid Leukemia,False,,False,0.04524831705243401
+REH,REH,ACH-000960,B-Lymphoblastic Leukemia/Lymphoma,False,,False,0.04265888131601325
+NCIH716,NCIH716,ACH-000491,Colorectal Adenocarcinoma,False,,False,-0.02840124941041329
+COLO783,COLO783,ACH-000812,Melanoma,False,,False,
+LAMA84,LAMA84,ACH-000301,Myeloproliferative Neoplasms,False,,False,
+IOMMLEE,IOMMLEE,ACH-000629,Meningothelial Tumor,False,,False,
+OELE,OELE,ACH-000494,Non-Cancerous,False,,False,
+HNT34,HNT34,ACH-000299,Acute Myeloid Leukemia,False,,False,
+KP1NL,KP1NL,,Unknown,False,,False,
+SNU840,SNU840,ACH-000280,Ovarian Epithelial Tumor,False,,False,-0.690256799133993
+MKN7,MKN7,ACH-000678,Esophagogastric Adenocarcinoma,False,,False,
+L363,L363,ACH-000183,Mature B-Cell Neoplasms,False,,False,0.1359540975852369
+KNS60,KNS60,ACH-000445,Diffuse Glioma,False,,False,-0.11809684053634716
+IGROV1,IGROV1,ACH-000966,Ovarian Epithelial Tumor,False,,False,-0.2507261932324608
+LS513,LS513,ACH-000007,Colorectal Adenocarcinoma,False,-1.17155,True,-0.18588802253698788
+SEM,SEM,ACH-000782,B-Lymphoblastic Leukemia/Lymphoma,False,,False,0.10617184038968086
+NCIH838,NCIH838,ACH-000416,Non-Small Cell Lung Cancer,False,,False,-0.2729622319698791
+ZR7530,ZR7530,ACH-000828,Invasive Breast Carcinoma,False,,False,
+SW48,SW48,ACH-000958,Colorectal Adenocarcinoma,False,,False,-0.03616872155153457
+JJN3,JJN3,ACH-000653,Mature B-Cell Neoplasms,False,,False,-0.019207798480735602
+PLB985,PLB985,ACH-000034,Acute Myeloid Leukemia,False,1.49515,False,
+U251MG,U251MG,ACH-000232,Diffuse Glioma,False,,False,-0.08711442285825567
+JHOM1,JHOM1,ACH-000237,Ovarian Epithelial Tumor,False,,False,-0.18338831241588122
+BT474,BT474,ACH-000927,Invasive Breast Carcinoma,False,,False,
+NB4,NB4,ACH-000294,Acute Myeloid Leukemia,False,1.66257,False,-0.06919372930315701
+TE9,TE9,ACH-000694,Esophageal Squamous Cell Carcinoma,False,,False,-0.03963469699819598
+ACHN,ACHN,ACH-000046,Renal Cell Carcinoma,False,,False,
+CAS1,CAS1,ACH-000464,Diffuse Glioma,False,,False,-0.018568604733154553
+EFO27,EFO27,ACH-000936,Ovarian Epithelial Tumor,False,,False,-0.07929909903985552
+HCC364,HCC364,ACH-000575,Non-Small Cell Lung Cancer,False,,False,
+EFO21,EFO21,ACH-000308,Ovarian Epithelial Tumor,False,,False,0.009514177605162627
+SNU1105,SNU1105,ACH-000368,Diffuse Glioma,False,,False,-0.1239385041737652
+BXPC3,BXPC3,ACH-000535,Pancreatic Adenocarcinoma,True,,False,-0.10334354003150878
+COV504,COV504,ACH-001048,Ovarian Epithelial Tumor,False,,False,-0.2597447880531425
+EFM19,EFM19,ACH-000330,Invasive Breast Carcinoma,False,1.08159,False,0.113075333256029
+NCIH1299,NCIH1299,ACH-000510,Non-Small Cell Lung Cancer,False,,False,-0.02888075022486046
+VCAP,VCAP,ACH-000115,Prostate Adenocarcinoma,False,-3.1033,True,-0.10058197329072202
+RMGI,RMGI,ACH-000719,Ovarian Epithelial Tumor,False,,False,-0.23177123605940025
+22RV1,22RV1,ACH-000956,Prostate Adenocarcinoma,False,,False,-0.13307726392104088
+SLR26,SLR26,ACH-000600,Renal Cell Carcinoma,False,,False,
+L33,L33,ACH-000685,Adenosquamous Carcinoma of the Pancreas,False,,False,0.0010014009361250381
+DLD1,DLD1,ACH-001061,Colorectal Adenocarcinoma,False,,False,0.09779667779399825
+NCIH1437,NCIH1437,ACH-000589,Non-Small Cell Lung Cancer,False,-1.3464,True,-0.06980293106529917
+NCIH2052,NCIH2052,ACH-000153,Pleural Mesothelioma,False,,False,-0.42438357505395297
+DBTRG05MG,DBTRG05MG,ACH-000863,Diffuse Glioma,False,,False,-0.01375088308590973
+TOV21G,TOV21G,ACH-000885,Ovarian Epithelial Tumor,False,,False,-0.19979229764247514
+U343,U343,ACH-000036,Diffuse Glioma,False,,False,-0.04043751048475
+LN443,LN443,ACH-000673,Diffuse Glioma,False,,False,0.11518044346007467
+HPAC,HPAC,ACH-000270,Pancreatic Adenocarcinoma,True,,False,
+NCIH23,NCIH23,ACH-000900,Non-Small Cell Lung Cancer,False,,False,0.033324001501575384
+LN215,LN215,ACH-000328,Diffuse Glioma,False,,False,
+OAW42,OAW42,ACH-000704,Ovarian Epithelial Tumor,False,,False,0.04563368187371747
+KM12,KM12,ACH-000969,Colorectal Adenocarcinoma,False,,False,0.15185107299921569
+UOK101,UOK101,ACH-000262,Renal Cell Carcinoma,False,,False,-0.07304475131805538
+COV362,COV362,ACH-000278,Ovarian Epithelial Tumor,False,,False,-0.15001058982397594
+HCC44,HCC44,ACH-000667,Non-Small Cell Lung Cancer,False,,False,-0.12349237469241403
+NIHOVCAR3,NIHOVCAR3,ACH-000001,Ovarian Epithelial Tumor,False,,False,0.15139295499447575
+SKMM2,SKMM2,ACH-000363,Mature B-Cell Neoplasms,False,,False,-0.11345350403167324
+T98G,T98G,ACH-000571,Diffuse Glioma,False,,False,-0.46389751235329757
+A2058,A2058,ACH-000788,Melanoma,False,,False,-0.11409234667667018
+TT,TT,ACH-001321,Medullary Thyroid Cancer,False,,False,
+NCIH1792,NCIH1792,ACH-000496,Non-Small Cell Lung Cancer,False,,False,-0.4167356547300119
+HS766T,HS766T,ACH-000178,Pancreatic Adenocarcinoma,True,,False,-0.6067569962840629
+NCIH660,NCIH660,ACH-000177,Prostate Small Cell Carcinoma,False,,False,
+NCIH1650,NCIH1650,ACH-000035,Non-Small Cell Lung Cancer,False,,False,-0.1452160045467187
+HCC2814,HCC2814,ACH-000690,Non-Small Cell Lung Cancer,False,,False,
+GP2D,GP2D,ACH-000982,Colorectal Adenocarcinoma,False,,False,
+HCC827,HCC827,ACH-000012,Non-Small Cell Lung Cancer,False,1.04961,False,0.05674395047994524
+RKN,RKN,ACH-000505,Leiomyosarcoma,False,,False,0.025597331335425938
+RKO,RKO,ACH-000943,Colorectal Adenocarcinoma,False,,False,0.0334983827906829
+HT55,HT55,ACH-000926,Colorectal Adenocarcinoma,False,,False,0.024937399179340985
+U87MG,U87MG,ACH-000075,Diffuse Glioma,False,1.24108,False,-0.18090283208064195
+HT29,HT29,ACH-000552,Colorectal Adenocarcinoma,False,,False,-0.1942322847042972
+HCC827GR5,HCC827GR5,ACH-000029,Non-Small Cell Lung Cancer,False,,False,0.0424260035656113
+SF767,SF767,ACH-000490,Cervical Squamous Cell Carcinoma,False,,False,-0.41468984600009884
+AM38,AM38,ACH-000269,Diffuse Glioma,False,,False,-0.06758232806291065
+LN340,LN340,ACH-000634,Diffuse Glioma,False,,False,-0.13324973008671273
+NALM6,NALM6,ACH-000938,B-Lymphoblastic Leukemia/Lymphoma,False,,False,0.011425746104078205
+SF172,SF172,ACH-000887,Diffuse Glioma,False,,False,-0.05991357849394319
+CALU1,CALU1,ACH-000511,Non-Small Cell Lung Cancer,False,,False,-1.2479489841089897
+THP1,THP1,ACH-000146,Acute Myeloid Leukemia,False,,False,0.10574347717604893
+HS944T,HS944T,ACH-000632,Melanoma,False,,False,-0.18580773029290626
+SKMEL5,SKMEL5,ACH-000730,Melanoma,False,,False,
+OE33,OE33,ACH-000383,Esophagogastric Adenocarcinoma,False,,False,-0.2786826649145945
+JHOC5,JHOC5,ACH-000324,Ovarian Epithelial Tumor,False,,False,-0.15161105977361664
+IGR39,IGR39,ACH-000550,Melanoma,False,,False,0.11884582365074567
+PANC1005,PANC1005,ACH-000060,Pancreatic Adenocarcinoma,True,,False,-0.3810967255007079
+HEC1A,HEC1A,ACH-000954,Endometrial Carcinoma,False,,False,
+NCIN87,NCIN87,ACH-000427,Esophagogastric Adenocarcinoma,False,,False,-0.11848205765477336
+786O,786O,ACH-000649,Renal Cell Carcinoma,False,,False,0.1146691050939754
+TYKNU,TYKNU,ACH-000430,Ovarian Epithelial Tumor,False,1.04756,False,-0.06966843343877765
+YKG1,YKG1,ACH-000570,Diffuse Glioma,False,,False,-0.20093321167418846
+HUG1N,HUG1N,ACH-000239,Esophagogastric Adenocarcinoma,False,,False,-0.1682981988744934
+KYSE30,KYSE30,ACH-000777,Esophageal Squamous Cell Carcinoma,False,,False,-0.2306268858120431
+COV644,COV644,ACH-000608,Ovarian Epithelial Tumor,False,,False,-0.1206352184883675
+NCIH2171,NCIH2171,ACH-000525,Lung Neuroendocrine Tumor,False,,False,0.016702171733822907
+OV90,OV90,ACH-000291,Ovarian Epithelial Tumor,False,,False,-0.18035843561077658
