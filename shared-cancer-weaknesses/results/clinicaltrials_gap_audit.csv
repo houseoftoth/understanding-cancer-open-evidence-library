@@ -1,0 +1,14 @@
+query_label,total_trials,sample_ncts
+CDS2 cancer,0,
+RPP25L cancer,0,
+UXS1 cancer,0,
+STX4 cancer,0,
+PTDSS1 cancer,0,
+CYB5B cancer,0,
+FERMT2 / Kindlin-2 cancer,0,
+ELMO2 cancer,0,
+Pitavastatin cancer,12,"NCT02344290, NCT04705909, NCT07351565"
+Pitavastatin recurrence/persister,4,"NCT07938099, NCT04512105, NCT05977738"
+Defactinib (FAK) cancer,43,"NCT06682572, NCT05787561, NCT07824960"
+Dasatinib + Osimertinib,3,"NCT02954523, NCT02465060, NCT05020275"
+Dasatinib + Erlotinib/Gefitinib,23,"NCT03878524, NCT02954523, NCT03297606"
