@@ -2,71 +2,57 @@
 
 [Back to index](../README.md)
 
-Practical steps that can help you or someone you care for. They do not replace medical care.
+A cancer diagnosis hits like a wall. You do not need to memorize oncology overnight—you need a clear checklist of actions that protect your survival and sanity.
 
-## When cancer is suspected or newly diagnosed
+## First steps after a suspicious result or new diagnosis
 
-- Write down your symptoms, when they started, and your questions.
-- Ask for copies of test results, pathology reports and scan reports. Keep them together.
-- Ask what type of cancer it is, the stage, and the grade.
-- Ask whether biomarker or molecular tests are needed, and whether results will be ready before treatment starts.
-- Ask what the goal of treatment is: cure, control, or comfort.
+1. **Get copies of everything.** Ask for written copies (or patient-portal access) of every **pathology report**, **imaging report**, and **molecular/biomarker report**. Keep them in one folder.
+2. **Bring a second person to appointments** (or ask permission to record the conversation on your phone). Stress makes it nearly impossible to remember technical details accurately.
+3. **Know who to call after hours.** Before starting any treatment, write down the 24-hour oncology triage number and the exact fever/symptom rules for going straight to the ER.
 
-## Questions to ask the care team
+## Essential questions to ask the oncology team
 
-- What is my diagnosis, in plain words?
-- What stage is it, and has it spread?
-- What are my treatment options, and what do you recommend? Why?
-- What are the benefits and risks of each option?
-- What side effects should I expect, and what can be done about them?
-- Which symptoms mean I should call you or go to emergency?
-- Who do I contact after hours?
-- Will I need follow-up tests, and how often?
+- **Exact diagnosis & stage:** *"What is the exact cancer type, subtype, grade, and stage?"*
+- **Goal of treatment:** *"Is the goal of this plan to **cure** the cancer, **control** it long-term, or **relieve symptoms**?"*
+- **Biomarker & genetic testing:** *"Has my tumor been tested for actionable mutations, fusions, or immunotherapy biomarkers? Should we wait for those results before starting systemic drugs? Should I have inherited (germline) genetic testing?"*
+- **All options:** *"What are the standard-of-care options, what are the realistic odds of benefit, and what are the main short- and long-term side effects?"*
+- **Clinical trials:** *"Are there clinical trials—here or at a major cancer center—that could give me access to better or newer treatments right now?"*
+- **Fertility (if relevant):** *"Could this treatment affect my ability to have children, and what fertility preservation steps need to happen **before** treatment starts?"*
+- **Emergency plan:** *"What symptoms mean I must go to the emergency room immediately?"*
 
 ## Second opinions
 
-- A second opinion can confirm a diagnosis or offer other treatment options.
-- It is reasonable to ask, especially if the diagnosis is rare or unclear, or if you are unsure about the plan.
-- Ask for copies of your records and samples to be sent to the second doctor.
+**Proven / standard of care:**
 
-## Biomarker testing
+Getting a **second opinion**—especially for a rare cancer, an advanced diagnosis, an unclear biopsy, or a major surgery—is normal and respected by good oncologists. Pathologists and tumor boards at major academic or NCI-Designated Cancer Centers occasionally revise a diagnosis or stage in ways that change the entire treatment plan. Asking for a second opinion does not offend a confident doctor.
 
-- Biomarker tests look for features of the cancer that can guide treatment.
-- Ask whether biomarker testing is recommended for your cancer, and whether results will be back before treatment begins.
+## Clinical trials: not just a "last resort"
 
-## Clinical trials
+- Modern cancer trials are **not** only for people out of options; many test promising new combinations as first-line therapy alongside standard care.
+- In cancer treatment trials, patients do **not** get "nothing" when an effective standard treatment exists—trials typically compare standard care against standard care plus a new approach, or against a promising new standard.
+- Free, trustworthy trial finders: [ClinicalTrials.gov](https://clinicaltrials.gov/), [NCI Clinical Trials](https://www.cancer.gov/research/participate/clinical-trials-search), and [Canadian Cancer Trials](https://www.canadiancancertrials.ca/).
+- **Red flags for predatory/unproven clinics:** promises of a "guaranteed cure for all cancers," secrecy about ingredients, claims that "doctors don't want you to know," pressure to stop standard oncology care, or huge out-of-pocket cash demands for unproven infusions.
 
-- Clinical trials test new treatments or new ways of using existing treatments.
-- Ask whether a trial is an option for you.
-- Before joining, ask what the trial is testing, what the possible benefits and risks are, what extra visits or tests are involved, and whether you can leave the trial later.
-- Resources: [NCI questions to ask about clinical trials](https://www.cancer.gov/research/participate/plan/questions), [ClinicalTrials.gov](https://clinicaltrials.gov).
+## Palliative care is NOT the same as hospice
 
-## Side effects
+**Checked against NCI & WHO:**
 
-- Tell your care team about side effects early. Many can be treated.
-- Fever during chemotherapy can be an emergency. See [cancer emergencies](06-emergencies.md).
-- Eating problems are common. See [lifestyle and nutrition](08-lifestyle-and-nutrition.md).
-- Tell your care team about all medicines, vitamins and herbal products you take.
+- **Palliative care** is specialized medical care focused on **relieving pain, nausea, shortness of breath, anxiety, and treatment side effects at ANY stage of cancer**—including while pursuing a cure. Studies show early palliative care improves quality of life and can even help patients live longer because they tolerate treatment better.
+- **Hospice care** is comfort-focused care near the end of life when curative or life-prolonging cancer treatments are no longer helping.
 
-## Follow-up
+## Supporting a loved one (and protecting the caregiver)
 
-- Keep follow-up appointments after treatment.
-- Ask for a follow-up care plan: which tests, how often, and which symptoms to watch for.
-- Report new or returning symptoms.
+- **Show up with specific help** rather than "let me know if you need anything": drive to appointments, take notes, pick up prescriptions, drop off simple meals, handle chores, or sit quietly without forcing toxic positivity.
+- **Caregiver burnout is real:** caregivers have high rates of exhaustion, anxiety, and neglected health. Divide tasks across friends/family, use hospital social workers and patient navigators, and take scheduled breaks.
 
-## Supporting someone with cancer
+## Follow-up and survivorship
 
-- Go with them to appointments if they want, and help take notes.
-- Help keep track of medicines, appointments and results.
-- Help with meals, transport and daily tasks.
-- Listen. Ask what kind of help they want.
-- Look after your own health too. Caregivers can ask for support.
+When active treatment ends, ask for a written **Survivorship Care Plan** listing:
+- Every drug, radiation site, and surgery received
+- Schedule for follow-up scans, blood tests, and exams
+- Signs of recurrence to watch for
+- Long-term late effects to monitor (heart, bone, nerve, thyroid, or secondary cancer screening)
 
-## Reliable information
+---
 
-- [National Cancer Institute](https://www.cancer.gov)
-- [Canadian Cancer Society](https://cancer.ca)
-- [World Health Organization: cancer](https://www.who.int/health-topics/cancer)
-- [World Cancer Research Fund](https://www.wcrf.org)
-
-Be careful with claims of cures that are not backed by clinical evidence.
+**Next:** [8. Lifestyle and nutrition](08-lifestyle-and-nutrition.md)

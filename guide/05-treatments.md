@@ -2,58 +2,80 @@
 
 [Back to index](../README.md)
 
-**There is no single cure for all cancer.** Some cancers can be cured, especially when found early. Others can be controlled for a long time. Some treatments aim to relieve symptoms and improve quality of life.
+## Straight talk: can cancer be cured?
 
-## Treatments that can cure some cancers
+**Proven / standard of care:**
 
-- **Surgery** can remove a localized cancer completely. For pancreatic cancer, the textbook says surgery can be curative, but only in a small subset of patients without direct tumour extension.
-- **Surgery plus radiation** can cure early testicular seminoma. The textbook says testicular cancer has become one of the most curable solid cancers, with expected 5-year survival over 95%.
-- **Radiation therapy** can cure some cancers, alone or with surgery.
-- **Drug treatments** can cure some cancers, especially some leukemias, lymphomas and testicular cancers. The excerpts give little detail on chemotherapy for specific cancers.
-- **Targeted therapy** can produce strong responses in cancers driven by a specific gene change. It controls disease more often than it cures advanced cancer.
+- There is **no single cure for all cancer**, because cancer is more than 100 distinct diseases driven by different mutations, tissues, and immune interactions.
+- **Yes, many individual cancers ARE cured today.** Cure is most likely when a solid tumor is caught early and removed completely, or in highly treatment-sensitive cancers such as testicular cancer (over 95% 5-year survival overall), Hodgkin lymphoma, many childhood acute lymphoblastic leukemias, and early-stage melanoma, thyroid, breast, prostate, and colorectal cancers.
+- When a cancer cannot be cured outright, modern oncology can often **control it for years** (turning some metastatic cancers into manageable chronic conditions), shrink tumors to relieve symptoms, and meaningfully extend survival and quality of life.
 
-## Treatments that control cancer or relieve symptoms
+*(This guide intentionally includes **no medication doses**. Drug choice, combinations, and dosing must always be managed by an oncology team.)*
 
-- **Chemotherapy** uses drugs that kill fast-growing cells. It can shrink or control cancer and may be given before or after surgery.
-- **Hormone therapy** blocks hormones that feed some cancers, such as some breast and prostate cancers.
-- **Targeted therapy** blocks specific molecules that cancer cells depend on.
-- **Immunotherapy** helps the immune system attack cancer. The excerpts mention immunotherapy only briefly.
-- **Palliative care** treats pain, symptoms and stress at any stage, alongside cancer treatment.
-- **Treatment of complications**, such as draining fluid around the heart or relieving spinal cord compression, can improve quality of life even when the cancer is advanced.
+## The 7 proven pillars of cancer treatment
 
-## Targeted therapy: what the excerpts say, updated
+### 1. Surgery
+- **Curative intent:** physically removing the entire tumor with a clean rim of normal tissue ("negative margins") and sampling nearby lymph nodes. Still the single most effective cure for most early-stage solid tumors.
+- **Palliative or supportive intent:** relieving a blockage (such as a bowel obstruction), stabilizing bone, or reducing tumor bulk to ease symptoms.
 
-- **EGFR inhibitors** (such as erlotinib and gefitinib) work well at first in lung cancers with certain EGFR mutations.
-- **Resistance** often follows. In about 50% of resistant tumours, the cause is a T790M mutation in EGFR.
-- The excerpts say second-generation EGFR inhibitors appear effective against T790M. Later evidence showed limited benefit against T790M. The third-generation drug osimertinib is the one designed for T790M.
-- **ALK fusions** occur in about 4% of non-small-cell lung cancers. Crizotinib was approved for these cancers. Newer ALK inhibitors have since been developed.
-- **ROS1 rearrangements** occur in 1% to 2% of non-small-cell lung cancers. Crizotinib showed promising activity.
-- **HER2 mutations** occur in a small share of lung adenocarcinomas. The excerpts describe sensitivity to lapatinib only in cell lines. A HER2-targeted antibody-drug conjugate was later approved for HER2-mutant lung cancer.
-- **KRAS mutations** occur in about 20% of lung cancers, mostly adenocarcinomas. The excerpts say direct KRAS inhibition was still being attempted. KRAS G12C inhibitors were later approved for some lung cancers.
-- **BRAF** is mutated in about 70% of melanomas and about 3% of lung cancers. One excerpt says "KRAS mutations found in 50% of melanomas." That conflicts with the BRAF figure and is likely a mix-up. See the accuracy review.
-- The excerpts say targeted therapy offers the specificity of killing tumour but not normal cells. Targeted drugs can still cause side effects.
+### 2. Radiation therapy
+- Uses high-energy X-rays, gamma rays, electrons, or **protons** to break cancer cell DNA beyond repair.
+- Delivered via **external beam radiation**, ultra-precise **stereotactic radiosurgery / SBRT**, **brachytherapy** (internal radioactive seeds), or **proton therapy** (especially useful near sensitive organs and in children to spare healthy tissue).
+- Used alone to cure some localized tumors, combined with surgery/chemo to prevent recurrence, or used rapidly to shrink painful bone metastases or relieve spinal cord compression.
 
-## Why treatment fails
+### 3. Cytotoxic chemotherapy
+- Systemic drugs that travel through the bloodstream to kill rapidly dividing cancer cells—essential when cancer has spread or microscopic cells may remain after surgery (**adjuvant** therapy) or to shrink a tumor before surgery (**neoadjuvant** therapy).
+- Major classes include alkylating agents, platinum compounds, antimetabolites, topoisomerase inhibitors, and mitotic/microtubule inhibitors.
+- Can cure certain cancers (such as testicular cancer, several lymphomas, and childhood leukemias) even after spread. Side effects (fatigue, nausea, hair loss, low blood counts/infection risk) happen because normal fast-dividing cells are also affected.
 
-- **Resistance:** cancer cells change, for example through new mutations, and stop responding.
-- **Spread:** cancer that has spread is harder to remove completely.
-- **Late diagnosis:** some cancers, such as pancreatic cancer, are often found late.
-- **The tissue around the tumour:** dense tissue and poor blood flow can block drugs from reaching cancer cells.
-- **Dormant cells:** cancer cells can survive treatment and grow again later.
-- **Side effects or frailty:** treatment may have to be reduced or stopped.
-- **Missed or delayed tests:** treatment may start before biomarker results are available, or abnormal results may not be followed up.
+### 4. Hormone (endocrine) therapy
+- Used for hormone-driven cancers (most notably estrogen/progesterone-receptor-positive breast cancer and androgen-driven prostate cancer).
+- Works by blocking hormone receptors or shutting down hormone production (for example, selective estrogen receptor modulators like tamoxifen, aromatase inhibitors like **anastrozole** or letrozole, or androgen-deprivation therapy).
 
-## Promising research, not proven cures
+### 5. Targeted therapy (updated past the 2010–2015 textbook era)
+Targeted drugs block specific mutated proteins, signaling pathways, blood-vessel signals, or DNA-repair vulnerabilities inside cancer cells. **Important correction:** targeted drugs are *not* side-effect-free—they still affect normal tissues that use those same pathways.
 
-- RNA-based treatments such as ribozymes and siRNA have shown effects in laboratory and animal studies, with limited human data.
-- Drugs aimed at epigenetic changes are an active research area.
-- Targeting the tissue around the tumour is being studied.
-- These are not established cures.
+Major proven classes today include:
+- **EGFR inhibitors:** third-generation inhibitors such as **osimertinib** overcome the *EGFR* T790M resistance mutation and are standard of care in *EGFR*-mutant non-small-cell lung cancer (replacing older first/second-generation drugs for many patients).
+- **KRAS G12C inhibitors:** once thought "undruggable," direct KRAS G12C inhibitors (**sotorasib**, **adagrasib**) are now FDA-approved for *KRAS* G12C–mutant lung cancer and in combinations for colorectal cancer.
+- **BRAF and MEK inhibitors:** proven in *BRAF* V600–mutant melanoma, lung, and other cancers (combining BRAF + MEK delays resistance).
+- **Kinase fusion inhibitors:** highly active drugs targeting *ALK*, *ROS1*, *RET*, and *NTRK* fusions (tumor-agnostic approvals for *NTRK* fusions).
+- **PARP inhibitors:** exploit **synthetic lethality** in tumors with *BRCA1/2* mutations or homologous recombination deficiency (HRD)—FDA-approved in ovarian, breast, prostate, and pancreatic cancers.
+- **Antibody-drug conjugates (ADCs):** "guided missiles" linking a targeted antibody directly to a potent chemotherapy payload. For example, **trastuzumab deruxtecan** is FDA-approved for *HER2*-mutant lung cancer and *HER2*-positive / *HER2*-low breast cancer.
+- **Anti-angiogenics and microenvironment/proteasome drugs:** VEGF-pathway inhibitors (such as **bevacizumab** and multi-kinase inhibitors like **sunitinib**) disrupt tumor blood vessels; proteasome inhibitors (such as **bortezomib**) disrupt survival signaling and bone-marrow stromal support in multiple myeloma.
 
-## Questions to ask
+### 6. Immunotherapy (the biggest proven leap since 2015)
+Instead of attacking the tumor directly, immunotherapy unleashes or engineers the patient's own immune system to recognize and destroy cancer cells:
+- **Immune checkpoint inhibitors:** antibodies blocking **PD-1**, **PD-L1**, **CTLA-4**, or **LAG-3** release the molecular "brakes" tumors use to hide from T cells. They have produced durable, multi-year remissions—and apparent cures in a subset of patients—in advanced melanoma, lung, kidney, bladder, MSI-high colorectal, and many other cancers.
+- **CAR-T cell therapy:** a patient's own T cells are genetically engineered to recognize a cancer surface marker and infused back; proven and FDA-approved for several relapsed leukemias, lymphomas, and multiple myeloma.
+- **TIL (tumor-infiltrating lymphocyte) therapy:** immune cells harvested directly from a patient's own tumor, expanded in the lab, and infused back—**lifileucel** received FDA approval in February 2024 for advanced melanoma, marking the first approved cellular therapy for a solid tumor.
+- **Bispecific T-cell engagers:** antibodies that physically tether T cells to cancer cells (approved in several blood cancers and select solid tumors).
 
-- What is the goal of this treatment: cure, control, or comfort?
-- What are the chances it will work for my cancer type and stage?
-- What are the side effects?
-- Are there biomarker tests that should be done before treatment starts?
-- Is a clinical trial an option?
+### 7. Epigenetic therapy
+- Proven in specific blood cancers (such as myelodysplastic syndromes, acute myeloid leukemia, and cutaneous T-cell lymphoma): **DNA hypomethylating agents** (**azacitidine**, **decitabine**—which *induce* DNA demethylation to turn silenced tumor suppressors back on) and **histone deacetylase (HDAC) inhibitors**. Because epigenetic silencing can return when drugs stop, sustained or combination regimens are an active focus of research.
+
+## Why cancer treatment fails (resistance and barriers)
+
+**From supplied excerpts (checked):**
+
+Understanding why treatments stop working is the key to beating cancer:
+
+1. **Acquired target mutations and gene amplification:** cancer cells mutate the drug's binding site (such as *EGFR* T790M) or make dozens of extra copies of the target gene (such as *DHFR* amplification on extrachromosomal "double minute" DNA causing methotrexate resistance).
+2. **Drug efflux pumps:** tumors ramp up membrane pumps—especially **ABC transporters** like **P-glycoprotein (MDR1)**—that physically pump chemotherapy drugs right back out of the cell.
+3. **Detoxification and enhanced DNA repair:** cancer cells boost **glutathione S-transferases (GSTs)** to neutralize platinum/alkylating drugs and export them, or overexpress DNA-repair enzymes like **MGMT** to fix chemotherapy-induced DNA damage before the cell dies.
+4. **Tumor heterogeneity and clonal evolution:** a single tumor contains millions of genetically slightly different cells. Even if a drug kills 99.9% of them, the resistant 0.1% survives and regrows.
+5. **Physical and stromal barriers:** dense extracellular matrix, disorganized leaky blood vessels, low oxygen (**hypoxia**), and high internal fluid pressure physically block drugs and immune cells from reaching the tumor core, while **MDSCs** and **cancer-associated fibroblasts** suppress immune attack.
+6. **Dormant metastatic cells and late diagnosis:** microscopic tumor cells can sleep quietly in distant organs for years before waking up; late-stage tumors have far more cells and far greater genetic diversity than early-stage tumors.
+
+## Emerging research (NOT proven cures yet)
+
+**Emerging research (not standard of care):**
+- **Personalized mRNA cancer vaccines:** custom mRNA vaccines trained on a patient's own tumor neoantigens (such as **mRNA-4157 / V940** combined with pembrolizumab) have shown encouraging recurrence reductions in Phase 2 melanoma trials and are in Phase 3 testing—promising, but not yet FDA-approved cures.
+- **Next-generation RAS inhibitors:** pan-KRAS and KRAS G12D inhibitors are in clinical trials aiming to reach mutations beyond G12C.
+- **RNA-based therapies (siRNA, ASOs, CRISPR):** chemically stabilized oligonucleotides and nanoparticle delivery platforms are advancing, though delivering RNA drugs reliably into solid tumors remains a major hurdle.
+- **Solid-tumor CAR-T, TCR-T, and epigenetic + immunotherapy combinations:** actively tested in clinical trials to break through immune-cold solid tumors.
+- **Caution from past failures:** not every promising lab idea works in humans—for example, the stromal enzyme drug **PEGPH20** looked dramatic in preclinical and early pancreatic cancer studies, then failed to improve survival in Phase 3 and was discontinued.
+
+---
+
+**Next:** [6. Cancer emergencies](06-emergencies.md)

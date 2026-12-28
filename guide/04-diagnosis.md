@@ -2,61 +2,63 @@
 
 [Back to index](../README.md)
 
-## Warning signs worth checking
+Finding cancer early—and identifying its exact biology—is one of the biggest drivers of survival. A symptom alone does not prove cancer, and an imaging scan alone rarely confirms it. Modern cancer diagnosis combines **clinical evaluation**, **imaging**, **tissue pathology**, and **molecular/biomarker testing**.
 
-These signs have many causes besides cancer. They are worth checking, especially if they last.
+## Warning signs worth getting checked promptly
 
-- A lump or swelling that is hard, larger than about 1.5 cm, fixed, or growing.
-- Hoarseness lasting more than 2 weeks.
-- A sore throat lasting several weeks in an adult.
-- Ear pain without an ear problem, in an adult.
-- Fluid in one ear (unilateral otitis media with effusion) in an adult.
-- Trouble or pain when swallowing.
-- A painless lump in a testicle, or scrotal swelling. Pain is the first symptom in up to 20% of testicular cancers.
-- New back pain in someone with cancer, especially pain that is worse at night or when lying down.
-- Unexplained weight loss, fever, night sweats.
-- A change in bowel habits, blood in the stool, or bleeding that is not explained.
-- Painless rectal bleeding, or blood mixed with stool.
-- Yellowing of the skin or eyes, especially with weight loss.
-- New diabetes later in life together with weight loss or abdominal pain, which can be a sign of pancreatic cancer.
-- Dark, velvety skin patches appearing suddenly in an adult.
+**From supplied excerpts (checked) & NCI / Canadian Cancer Society:**
 
-## Steps in diagnosis
+Most of these symptoms turn out to be caused by something other than cancer, such as infection or inflammation. Still, any persistent or unexplained warning sign deserves a timely medical evaluation—especially if it lasts more than two weeks:
 
-1. **History and examination.** The doctor asks about symptoms, smoking, work exposures, family history and weight loss, and examines the area.
-2. **Imaging.** Ultrasound, X-ray, CT, MRI or PET scans show where a problem is and whether it has spread.
-3. **Tissue sample.** Cancer is usually confirmed by looking at cells or tissue.
-   - **Biopsy:** a piece of tissue is removed.
-   - **Fine-needle aspiration:** cells are drawn out with a thin needle. Common for breast, thyroid and lymph nodes.
-   - **Cytology:** cells shed into fluid, such as urine or pleural fluid, or collected by Pap smear.
-4. **Pathology.** A pathologist examines the sample, decides whether it is cancer, and reports the type and grade.
-5. **Staging.** Scans, surgery or both show how far the cancer has spread.
-6. **Molecular and biomarker tests.** These look for gene changes or proteins that guide treatment or prognosis.
+- **A new or growing lump or swelling:** especially a neck, breast, armpit, or groin mass that is firm/hard, larger than ~1.5 cm, fixed to deeper tissue, or does not shrink after 2 weeks.
+- **Persistent head-and-neck signs in adults:** hoarseness lasting more than 2 weeks, a persistent sore throat, trouble or pain swallowing, unexplained ear pain with a normal ear exam, or fluid in one ear (*unilateral otitis media with effusion*) in an adult.
+- **Testicular signs:** a painless lump or swelling in a testicle (pain is the first symptom in up to ~20% of testicular cancers).
+- **New or worsening back pain in someone with a history of cancer:** especially pain worse at night or when lying flat (needs urgent evaluation for spinal cord compression—see [Emergencies](06-emergencies.md)).
+- **Unexplained systemic symptoms:** unintentional weight loss, persistent unexplained fevers, drenching night sweats, or severe new fatigue.
+- **Unexplained bleeding or persistent organ changes:** blood in stool, urine, or cough; postmenopausal bleeding; a lasting change in bowel or bladder habits; a new or changing skin mole or non-healing sore.
 
-## What makes a diagnosis reliable
+*(Note: If a doctor treats a suspected infection in a neck mass with antibiotics, an adult whose lump does not resolve within 2 weeks—or who has red-flag signs—needs specialist ENT evaluation rather than repeated courses of antibiotics.)*
 
-- The sample must be adequate, representative and properly preserved.
-- Clinical information helps the pathologist. Tell the care team about earlier radiation, injuries or other conditions.
-- Some diagnoses are difficult, and experts can disagree. A second pathology review can be reasonable, especially for rare tumours.
-- Frozen-section diagnosis during surgery is usually accurate, but sometimes standard processing is needed before major surgery.
+## Step 1: Imaging (finding where the tumor is)
 
-## Molecular tests
+Imaging locates suspicious masses, guides biopsies, and measures stage (spread):
+- **Ultrasound:** fast, radiation-free first look at lumps (neck, thyroid, breast, testicle, abdomen).
+- **CT scan:** detailed cross-sectional view of chest, abdomen, pelvis, and lymph nodes; standard workhorse for staging.
+- **MRI:** best soft-tissue detail for brain, spinal cord, liver, pelvis, and bone marrow.
+- **PET-CT:** tracks high-glucose metabolic activity across the whole body to spot active spread or check treatment response.
 
-- Tell apart cancer from reactive changes in some blood cancers.
-- Find chromosome changes that confirm a diagnosis, such as in Ewing sarcoma.
-- Predict behaviour, such as gene changes linked to outcome in neuroblastoma.
-- Detect small amounts of remaining leukemia after treatment.
-- Find inherited mutations that raise cancer risk.
-- **Guide treatment.** Examples from the excerpts: PML-RARA in acute promyelocytic leukemia, BCR-ABL in chronic myeloid leukemia, EGFR mutations and ALK rearrangements in lung cancer, BRAF mutations in melanoma.
-- **Liquid biopsy:** blood tests that look for tumour DNA. They can be repeated over time without another tissue biopsy.
+## Step 2: Tissue biopsy and pathology (the gold standard)
 
-## Examples by area
+**Proven / standard of care:**
 
-- **Neck mass:** CT of the neck with contrast is the usual first detailed scan. Hoarseness over 2 weeks needs referral to an ear, nose and throat specialist.
-- **Testicular lump:** scrotal ultrasound.
-- **Pancreatic cancer:** CT with contrast. Endoscopic ultrasound is the most sensitive test for small tumours.
-- **Spinal cord compression:** MRI is the gold standard.
+With rare exceptions, **cancer cannot be diagnosed without looking at cells or tissue under a microscope**. A **biopsy** (core needle biopsy, excisional biopsy, endoscopic biopsy, or bone marrow biopsy) gives a pathologist the material needed to confirm:
+- Whether the cells are malignant or benign
+- The **tissue of origin** and exact cancer subtype
+- The **grade** (how abnormal and fast-dividing the cells look)
+- **Immunohistochemistry (IHC):** antibody stains that identify specific proteins on the tumor cells (such as hormone receptors ER/PR, HER2, or PD-L1)
+- **Flow cytometry:** essential for classifying leukemias and lymphomas by their surface protein patterns
+- **Cytogenetics and FISH:** detecting chromosome rearrangements or translocations (critical in leukemias, lymphomas, and many sarcomas where standard chromosome preparations are hard to obtain)
 
-## Tumour markers
+## Step 3: Molecular and biomarker testing (critical before treatment)
 
-Blood tumour markers can help monitor some cancers, but they are not reliable on their own for diagnosis. Ask what a marker result means in your case.
+**Proven / standard of care (NCI) & supplied excerpts (updated):**
+
+Two patients with the "same" cancer under a standard microscope can have completely different genetic drivers—and completely different survival depending on whether their tumor is matched to the right drug.
+
+Before starting systemic therapy for many advanced or high-risk cancers, ask your oncologist whether **comprehensive biomarker testing** (next-generation sequencing / molecular profiling) is appropriate. Key biomarkers that directly guide proven treatments include:
+- **Actionable driver mutations and fusions:** *EGFR*, *ALK*, *ROS1*, *RET*, *MET*, *BRAF* V600E, *KRAS* G12C, *HER2/ERBB2*, *NTRK* fusions, *FGFR* alterations
+- **DNA repair defects:** *BRCA1/2* and homologous recombination deficiency (**HRD**), which predict sensitivity to **PARP inhibitors**
+- **Immunotherapy biomarkers:** microsatellite instability-high (**MSI-H** / **dMMR**), high tumor mutational burden (**TMB-H**), and **PD-L1** expression
+- **Epigenetic biomarkers:** such as ***MGMT* promoter methylation** in glioblastoma, which disables a DNA-repair enzyme and predicts better response to alkylating chemotherapy
+
+## Step 4: Liquid biopsy (ctDNA and CTCs)
+
+**From supplied excerpts (checked) & NCI:**
+
+A **liquid biopsy** tests a standard blood draw for tiny fragments of **circulating tumor DNA (ctDNA)** or whole **circulating tumor cells (CTCs)** shed into the bloodstream.
+- **Proven uses today:** detecting actionable mutations when tissue is hard to biopsy; tracking the emergence of drug-resistance mutations (like *EGFR* T790M) over time without repeat invasive biopsies; and increasingly, checking **minimal residual disease (MRD)** after surgery or treatment in specific cancers.
+- **Still investigational:** using multi-cancer liquid biopsy blood tests to screen healthy people without symptoms (see [Prevention and screening](03-prevention-and-screening.md)).
+
+---
+
+**Next:** [5. Treatments: cure, control, and why treatment fails](05-treatments.md)

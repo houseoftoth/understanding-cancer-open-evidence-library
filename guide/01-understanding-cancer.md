@@ -2,32 +2,76 @@
 
 [Back to index](../README.md)
 
-## What cancer is
+## What cancer actually is
 
-- Cancer is not one disease. It is a group of diseases in which cells grow out of control and can invade nearby tissue or spread to other parts of the body.
-- Cancers are named by the tissue they start in. A cancer that has spread is still named after where it started.
-- Most cancers that reach the spinal cord, the sac around the heart, or the large vein to the heart have spread from somewhere else, such as the lung or breast.
+**Proven / standard of care:**
 
-## Grade and stage
+Cancer is **not one single disease**. It is a family of more than 100 diseases that share two core behaviors:
 
-- **Grade** describes how the cancer cells look under the microscope. Poorly differentiated cells look less like normal cells and often behave more aggressively. The link is useful but not perfect.
-- **Stage** describes how far the cancer has spread: the size of the tumour, whether nearby lymph nodes are involved, and whether it has spread to distant organs.
-- The main staging system is **TNM**: T for the primary tumour, N for regional lymph nodes, M for distant metastases.
-- In standard TNM, **Tis** means carcinoma in situ (abnormal cells that have not invaded), and **T0** means no evidence of a primary tumour. One excerpt says T0 means an in situ lesion. That is incorrect. See the [accuracy review](../accuracy-review.md).
-- Staging is generally more useful for prognosis than grading.
-- Molecular features add prognostic information. For early breast cancer, molecular testing is part of standard staging.
+1. **Uncontrolled cell growth:** cells ignore the normal signals that tell them to stop dividing or die.
+2. **Invasion and spread (metastasis):** malignant cells can push into nearby tissue and travel through the bloodstream or lymphatic system to form new tumors in distant organs.
 
-## Effects away from the tumour (paraneoplastic syndromes)
+A **benign** tumor grows locally and does not invade surrounding tissue or spread. A **malignant** tumor (cancer) can invade and spread. Cancers are always named after **where they started**, not where they spread—so breast cancer that spreads to the bone or brain is still metastatic breast cancer, not bone or brain cancer.
 
-Some cancers cause symptoms far from the tumour, through hormones or immune reactions.
+## How a normal cell turns into cancer
 
-- **High blood calcium:** probably the most common paraneoplastic syndrome. It can come from bone breakdown or from tumour-released parathyroid hormone-related protein (PTHrP), often from squamous cell lung cancer.
-- **Cushing syndrome:** excess cortisol-type hormone, often from small-cell lung cancer making ACTH.
-- **Nerve and muscle syndromes:** neuropathies, cerebellar problems, muscle weakness.
-- **Skin changes:** acanthosis nigricans (dark, velvety thickened skin). The excerpt says about 50% of cases are linked to cancer. That figure is doubtful; see the accuracy review.
-- **Blood clots:** migratory thrombophlebitis, most often linked to pancreatic or lung cancer.
-- **Weight and muscle loss (cachexia):** caused by factors released by the tumour or the immune system.
+**From supplied excerpts (checked) & NCI:**
 
-## Why this matters
+Normal cells have strict safety brakes. Cancer develops through **clonal evolution**—a multi-step buildup of changes that lets one rogue cell lineage outcompete normal cells:
 
-Knowing the type, grade, stage and molecular features guides treatment. Ask your care team to explain each of these for your diagnosis.
+- **Genetic mutations (DNA sequence changes):**
+  - **Oncogenes** act like a gas pedal stuck to the floor (examples include *KRAS*, *BRAF*, *EGFR*, *HER2/ERBB2*, and *MYC*).
+  - **Tumor suppressor genes** act like broken brakes (examples include *TP53*, *RB1*, *PTEN*, *APC*, and *BRCA1/2*). For example, *TP53* is mutated in roughly half of all human cancers—and in over 90% of high-grade serous ovarian cancers.
+- **Epigenetic switches (without changing the DNA letters):**
+  - Cells control which genes are turned on or off using chemical tags on DNA (**DNA methylation**) and on the histone proteins that DNA wraps around.
+  - In cancer, protective tumor suppressor genes are often silenced by abnormal **promoter hypermethylation**, while broad regions of the genome lose normal methylation stability. Unlike DNA mutations, epigenetic silencing is potentially reversible—which is why epigenetic drugs are an active area of oncology.
+
+### Core hallmarks of cancer cells
+
+To survive and spread, cancers typically acquire several hallmark abilities:
+- Sustaining growth signals even without external permission
+- Ignoring growth suppressors and evading programmed cell death (**apoptosis**)
+- Enabling limitless replication
+- Building their own blood supply (**angiogenesis**)
+- Shifting shape to become mobile and invasive (**epithelial-to-mesenchymal transition, or EMT**), allowing cells to break free, enter blood vessels, survive in circulation, and seed distant organs
+- Hiding from or shutting down the **immune system**
+
+## The tumor microenvironment: cancer is not alone
+
+**From supplied excerpts (checked):**
+
+A solid tumor is not just a ball of cancer cells. It builds a supportive neighborhood—the **tumor microenvironment (TME)**—that helps it grow, spread, and resist drugs:
+- **Extracellular matrix (ECM):** the protein scaffolding around cells. Tumors often stiffen and remodel this matrix, creating a physical barrier that raises fluid pressure and blocks chemotherapy from reaching deep inside the tumor.
+- **Cancer-associated fibroblasts (CAFs):** hijacked structural cells that secrete growth factors and chemical signals (like the chemokine **CXCL12**) that fuel tumor growth and blood vessel formation.
+- **Hijacked immune and blood cells:** myeloid-derived suppressor cells (**MDSCs**) and tumor-associated macrophages actively suppress cancer-killing T cells, while **platelets** can coat circulating tumor cells in the bloodstream to shield them from immune attack and help them lodge in new organs.
+
+## Grade vs. stage: two different things
+
+People often mix these up, but both matter for prognosis and treatment:
+
+- **Grade** describes **how abnormal the cells look under a microscope** (differentiation).
+  - **Low-grade (well-differentiated)** cells still resemble normal tissue and usually grow more slowly.
+  - **High-grade (poorly differentiated)** cells look disordered and tend to grow and spread faster.
+- **Stage** describes **how far the cancer has physically spread** in the body, determined by imaging, exam, and sometimes surgery.
+  - Most solid tumors use the **TNM system**:
+    - **T (Tumor):** size and local depth of the primary tumor. **Tis** means *carcinoma in situ* (abnormal cells confined to the surface layer, not yet invasive). **T0** means no evidence of a primary tumor. **T1–T4** describe increasing size or local invasion.
+    - **N (Nodes):** whether cancer has reached nearby lymph nodes (**N0** = none; **N1–N3** = increasing involvement).
+    - **M (Metastasis):** whether cancer has spread to distant organs (**M0** = no distant spread; **M1** = distant metastasis).
+  - T, N, and M are combined into **Stages 0 through IV**. Stage 0 is in situ; Stage IV generally means distant spread. (Blood cancers like leukemias, lymphomas, and myeloma use their own staging or risk systems.)
+
+## Paraneoplastic syndromes: distant effects of cancer
+
+**From supplied excerpts (checked):**
+
+Sometimes a cancer causes symptoms far away from the tumor itself—not because it spread there, but because the tumor releases hormone-like proteins or triggers a misfired immune response against normal tissues. These are called **paraneoplastic syndromes**, and they can occasionally be the very first clue that a hidden cancer is present:
+
+- **High blood calcium (humoral hypercalcemia of malignancy):** the most common endocrine paraneoplastic syndrome, usually driven by tumor secretion of **PTHrP** (parathyroid hormone–related protein), which mimics parathyroid hormone and pulls calcium out of bone. See [Emergencies](06-emergencies.md).
+- **Low blood sodium (SIADH):** tumors (especially small-cell lung cancer) can release antidiuretic hormone, causing dangerous water retention and confusion.
+- **Cushing syndrome:** ectopic ACTH production raising cortisol levels.
+- **Blood clots (Trousseau syndrome):** cancer makes blood more prone to clotting, sometimes causing unexplained or migrating vein clots before the cancer is even diagnosed.
+- **Nerve and muscle syndromes:** immune cross-reactions causing neuropathy, balance problems (cerebellar degeneration), or muscle weakness (such as Lambert-Eaton syndrome).
+- **Clubbing and joint pain (hypertrophic osteoarthropathy):** painful swelling of joints and clubbing of fingers, most often tied to lung tumors.
+
+---
+
+**Next:** [2. What causes cancer](02-causes.md)

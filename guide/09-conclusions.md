@@ -1,42 +1,52 @@
-# 9. Conclusions
+# 9. Conclusions, open science, and research hypotheses
 
 [Back to index](../README.md)
 
-## What the material supports
+## What the full body of evidence firmly supports today
 
-- **There is no single cure for all cancer.** Cancer is many diseases.
-- **Some cancers can be cured**, especially when found early and removed or treated completely. Testicular cancer is one example, with expected 5-year survival over 95% according to the textbook.
-- **Other treatments control cancer** or relieve symptoms, and can extend or improve life without curing the disease.
-- **The biggest avoidable causes** are tobacco, alcohol, excess body weight, some infections, ultraviolet light, and workplace or environmental carcinogens.
-- **Prevention works best as a package:** no tobacco, little or no alcohol, healthy weight, activity, a diet rich in plants, vaccines, and screening.
-- **Diagnosis depends on tissue examination**, supported by imaging and, increasingly, molecular tests.
-- **Emergencies need fast action.** Fever with low white cells, spinal cord compression, and tamponade can become life-threatening quickly.
+**Proven / standard of care:**
 
-## Why treatment fails
+1. **There is no single cure for all cancer.** Cancer is over 100 biologically distinct diseases. Treating it honestly starts with rejecting one-size-fits-all cure claims.
+2. **Survival is already far better than it was 15–30 years ago—and depends heavily on timing and matching.** Early detection, complete surgical removal, modern targeted therapies (osimertinib, KRAS G12C inhibitors, PARP inhibitors, ADCs), and immunotherapies (checkpoint inhibitors, CAR-T, TIL therapy) have turned once-rapidly-fatal diagnoses into curable or multi-year manageable conditions for many patients.
+3. **Roughly 40% of adult cancer cases—and nearly half of cancer deaths—are linked to avoidable factors.** Tobacco (#1), excess body weight (#2), alcohol (#3), UV radiation, physical inactivity, poor diet, radon/workplace carcinogens, and preventable infections (HPV, HBV, HCV, *H. pylori*) remain the biggest levers humanity already controls.
+4. **Biomarker testing and emergency awareness directly save lives.** Asking for molecular profiling before systemic therapy and recognizing emergencies (febrile neutropenia, hypercalcemia, spinal cord compression, tamponade, blood clots) can make the difference between survival and preventable death.
+5. **Textbooks age fast and contain real errors.** Reviewing the full supplied excerpts uncovered 40 errors, typos, misnumbered citations, and outdated claims (see [Accuracy review](../accuracy-review.md)). Every medical claim must be checked against primary, current, open evidence.
 
-- Resistance to drugs.
-- Spread of the cancer.
-- Late diagnosis.
-- Barriers around the tumour.
-- Missed or delayed tests.
+## Where the biggest bottlenecks remain
 
-## Promising research
+- **Drug resistance and clonal evolution:** tumors adapt faster than fixed, single-drug regimens.
+- **Late detection:** cancers like pancreatic, ovarian, and many lung cancers are still mostly caught after spread.
+- **Physical and immune barriers:** dense stroma, hypoxia, and immune-suppressive microenvironments block therapies in solid tumors.
+- **Siloed data and trial bottlenecks:** negative trials go underreported, hospital datasets stay locked in silos, and most adult cancer patients never get matched to a clinical trial.
 
-- RNA-based treatments, epigenetic drugs and treatments aimed at the tumour's surroundings are being studied. They are not proven cures.
+## Author's stated position (Sasha Toth)
 
-## Proposed conclusions
+*The following is Sasha Toth's stated position—not a textbook finding:*
 
-These are readings of the evidence, not proven facts.
+Pharmaceutical profit motives have heavily shaped what gets funded, published, and prioritized in cancer research. To genuinely expand human knowledge, save lives, and move toward real cures or durable control of cancer, medical research must be **open-sourced**, **open to independent scrutiny**, and **held accountable** whenever misleading or flawed data appears. Furthermore, **regulation of superintelligence and advanced artificial intelligence in medicine should be mandatory**—and explicitly directed toward the continuous goal of curing cancer and intercepting its earliest introductory stages of mutation, gene activation, and metastasis.
 
-- The most reliable ways to improve survival today are prevention, early detection, timely follow-up of abnormal results, biomarker testing before treatment when it guides therapy, and fast treatment of emergencies.
-- Claims of a single cure for all cancer should be treated with caution.
-- Older textbook statements about targeted drugs need checking against current approvals.
+## Proposed conclusions and testable research hypotheses (UNPROVEN)
 
-## Author's view
+> **Important label:** The ideas below are **proposed conclusions and unproven research hypotheses** grounded in the biology and gaps reviewed in this library. They are **not** proven treatments, **not** medical advice, and **not** discovered cures.
 
-Sasha Toth's view, not a textbook finding: profit motives in the pharmaceutical industry have strongly influenced cancer research. Research should be open, open to scrutiny, and corrected when it misleads. Regulation of advanced artificial intelligence in medicine should be mandatory and directed toward curing cancer, including early stages, mutation, spread and gene activation.
+### Hypothesis 1: Adaptive ctDNA-guided therapy switching before clinical progression
+- **Rationale:** Waiting until a CT scan shows visible tumor growth means a resistant clone has already expanded to billions of cells. Sensitive blood-based ctDNA assays can spot emerging resistance mutations weeks or months earlier.
+- **How to test:** Randomized multicenter trials comparing standard scan-triggered treatment switching versus **ctDNA-triggered adaptive switching or combination escalation** in advanced solid tumors, with overall survival and quality of life (not just surrogate clearance) as primary endpoints.
 
-## Gaps
+### Hypothesis 2: Open, auditable multimodal cancer registries to surface missed drug-repurposing signals and expose negative data
+- **Rationale:** Fragmented hospital records and publication bias hide both why specific off-patent/repurposed combinations fail and which rare molecular subgroups respond unexpectedly well.
+- **How to test:** Establish privacy-preserving, open-schema, independently audited outcome registries linking tumor multi-omics, treatment history, toxicities, and survival; benchmark AI models on **prospective** out-of-hospital validation cohorts to test whether AI-flagged repurposed combinations outperform standard care in randomized Phase 2 trials.
 
-- The excerpts give limited detail on chemotherapy, immunotherapy and hormone therapy for specific cancers.
-- Some supplied batches were available only up to a length limit, so later parts of those excerpts may not have been reviewed. See the [source note](../source-note.md).
+### Hypothesis 3: Sequential epigenetic priming + immune checkpoint blockade in "immune-cold" solid tumors
+- **Rationale:** Epigenetic silencing (abnormal DNA hypermethylation and histone deacetylation) shuts down antigen-presentation machinery and endogenous retroviral signals that normally alert T cells. Because epigenetic silencing is reversible, low-toxicity priming could make "cold" tumors visible to immunotherapy.
+- **How to test:** Biomarker-stratified randomized Phase 2 trials measuring pre- and post-priming tumor T-cell infiltration, antigen-presentation gene re-expression, and durable response rates versus checkpoint inhibitor alone, with strict toxicity monitoring.
+
+### Hypothesis 4: Host metabolism and microbiome co-interventions alongside immunotherapy
+- **Rationale:** Emerging observational and early clinical evidence links gut microbiome diversity and high dietary fiber intake to stronger immune checkpoint inhibitor responses, while metabolic inflammation fuels resistance.
+- **How to test:** Controlled dietary-fiber and defined-microbiome consortia trials randomized alongside standard PD-1/PD-L1 therapy (with strict weight/cachexia safety floors so patients never lose muscle), measuring progression-free survival, immune-related adverse events, and fecal/blood immune biomarkers.
+
+*(For pediatric, adolescent, and young adult cancer hypotheses—including AI-focused proposals tied to Executive Order 14355—see [10. Children, adolescents, and young adults](10-children-and-young-adults.md).)*
+
+---
+
+**Next:** [10. Children, adolescents, and young adults (and AI)](10-children-and-young-adults.md)
