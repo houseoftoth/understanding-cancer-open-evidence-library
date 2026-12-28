@@ -1,0 +1,8 @@
+cohort_stratum,n_patients,median_age,median_tmb,any_driver25_n,any_driver25_pct,comut_2plus_n,comut_2plus_pct,actionable_n,actionable_pct,actionable_ci_lo,actionable_ci_hi,top_actionable
+Pediatric Primary/Mixed (DKFZ 2017),876,7.0,0.23,226,25.8,45,5.1,27,3.1,2.1,4.4,"{""BRAF V600"": 9, ""PIK3CA hotspot"": 9, ""IDH1 R132"": 7, ""KIT activating"": 2, ""BRCA2 truncating"": 1}"
+Pediatric Relapsed/Refractory (MAPPYACTS 2022),674,12.0,0.6,187,27.7,41,6.1,23,3.4,2.3,5.1,"{""BRAF V600"": 7, ""PIK3CA hotspot"": 7, ""IDH1 R132"": 2, ""BRCA2 truncating"": 2, ""KRAS G12C"": 2}"
+Pediatric <18 (MSK-50K),1152,9.0,0.88,468,40.6,138,12.0,86,7.5,6.1,9.1,"{""BRAF V600"": 36, ""PIK3CA hotspot"": 21, ""IDH1 R132"": 12, ""KIT activating"": 5, ""KRAS G12C"": 4}"
+AYA 18-39 (MSK-50K),5326,33.0,2.63,3568,67.0,2143,40.2,1289,24.2,23.1,25.4,"{""PIK3CA hotspot"": 481, ""IDH1 R132"": 350, ""BRAF V600"": 181, ""ERBB2 activating"": 67, ""BRCA2 truncating"": 61}"
+Older Adult >=40 (MSK-50K),40000,61.0,4.39,33129,82.8,22951,57.4,9491,23.7,23.3,24.1,"{""PIK3CA hotspot"": 3772, ""BRAF V600"": 1089, ""KRAS G12C"": 1059, ""EGFR canonical"": 696, ""ERBB2 activating"": 673}"
+AYA <40 (TCGA PanCancer),1034,33.0,0.7,647,62.6,340,32.9,430,41.6,38.6,44.6,"{""IDH1 R132"": 217, ""BRAF V600"": 142, ""PIK3CA hotspot"": 47, ""IDH2 R140/R172"": 12, ""KIT activating"": 9}"
+Older Adult >=40 (TCGA PanCancer),8767,62.0,2.23,6448,73.5,3791,43.2,1840,21.0,20.1,21.9,"{""PIK3CA hotspot"": 758, ""BRAF V600"": 399, ""IDH1 R132"": 234, ""BRCA2 truncating"": 126, ""KRAS G12C"": 100}"

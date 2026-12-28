@@ -15,6 +15,7 @@
 - **Supporting yourself or someone who was just diagnosed?** Go straight to [4. How cancer is diagnosed](guide/04-diagnosis.md), [5. Treatments](guide/05-treatments.md), [6. Cancer emergencies](guide/06-emergencies.md), and [7. Patients and caregivers](guide/07-patients-and-caregivers.md).
 - **Looking for prevention, screening, diet, or lifestyle guidance?** Read [3. Prevention and screening](guide/03-prevention-and-screening.md) and [8. Lifestyle and nutrition](guide/08-lifestyle-and-nutrition.md).
 - **Interested in childhood, teen, and young adult cancer or AI research?** Read [10. Children, adolescents, and young adults](guide/10-children-and-young-adults.md).
+- **Want original, reproducible cancer data analysis?** Read our [Pan-Cancer Survival Epistasis Audit & Pediatric/AYA Actionable Gap Study](analysis/README.md) (4 public cBioPortal cohorts, 66,324 sequenced samples, full Python code & figures).
 - **Want to check our sources, errors caught, or suggest a fix?** Read [accuracy-review.md](accuracy-review.md), [references.md](references.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
@@ -42,6 +43,11 @@ Throughout the guide, claims are labeled so you can tell proven care apart from 
 ---
 
 ## What is inside every file
+
+### `analysis/` — Original reproducible pan-cancer data analysis (66,324 samples)
+- [analysis/README.md](analysis/README.md) — Predefined co-mutation survival epistasis audit across MSK-IMPACT 50K (n = 43,609) and TCGA PanCancer Atlas (n = 9,691), plus a 4-cohort pediatric/AYA actionable target gap analysis (including DKFZ 2017 and MAPPYACTS 2022)
+- [analysis/figures/](analysis/figures/) — Publication-grade figures (300 DPI PNGs) showing hypermutator confounding, Simpson's paradox, Kaplan-Meier positive controls, and the 7.4-fold pediatric actionable point/indel gap
+- [analysis/scripts/](analysis/scripts/) & [analysis/results/](analysis/results/) — Portable Python scripts (100% free open-source tools) and full CSV results tables for independent reproduction
 
 ### `whitepaper/` — The 4-page executive overview
 - [whitepaper/cancer-whitepaper.pdf](whitepaper/cancer-whitepaper.pdf) — Printable 4-page white paper on what cancer is and how we cure, control, and prevent it
