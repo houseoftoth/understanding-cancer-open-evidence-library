@@ -1,0 +1,13 @@
+agent,verified_cancer_trials,phase2_or_3_trials,completed_phase3,notes
+"Fenbendazole",0,0,0,"1 raw CT.gov hit (NCT00516945) is a hepatitis B/lamivudine study, not a fenbendazole cancer trial"
+"Ivermectin",3,2,0,"7 raw hits include 2 wart trials, 1 COVID-19 trial (terminated), 1 skin-rash trial; 3 actual anticancer trials (e.g. NCT05318469 recruiting)"
+"Mebendazole",11,6,0,"Human-approved benzimidazole; Phase 1/2 glioma and solid tumor studies, 0 completed Phase 3"
+"Trametes / Coriolus versicolor (Turkey Tail)",8,0,0,"8 trials on US CT.gov (separate Japanese PSK randomized trials exist outside CT.gov)"
+"Berberine",11,2,1,"Mostly colorectal adenoma prevention and metabolic adjunct studies"
+"Mistletoe (Viscum album)",22,10,2,"Includes Johns Hopkins IV Phase 1 (NCT03051477); European trials show QoL benefit, survival remains debated"
+"Artesunate / Artemisinin",24,12,1,"Early-phase colorectal/solid tumor and cervical dysplasia studies"
+"Regional Hyperthermia",26,17,1,"EORTC 62961 Phase 3 RCT proved 10-year survival gain in high-risk soft tissue sarcoma"
+"Melatonin (cancer)",55,30,8,"Mostly sleep/QoL/radiation-fatigue adjuncts; survival claims remain unproven in large Western Phase 3"
+"High-dose IV Vitamin C (pharmacological ascorbate)",57,38,1,"Phase 2 RCT (NCT02905578) doubled median OS in metastatic pancreatic cancer; needs Phase 3 confirmation"
+"Cannabinoids (CBD/THC)",68,43,10,"Overwhelmingly pain, nausea, appetite, and cachexia trials; antitumor efficacy unproven in humans"
+"Curcumin",94,46,3,"Poor oral bioavailability limits systemic tumor levels; mostly prevention/inflammation/adjunct trials"

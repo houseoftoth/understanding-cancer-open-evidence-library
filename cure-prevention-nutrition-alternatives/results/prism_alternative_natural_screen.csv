@@ -1,0 +1,6 @@
+keyword,category,matched_name,broad_id,dose_uM,n_lines,median_lfc,p10_lfc,pct_kill_50,pct_kill_75,top_sensitive_lineage,top_lineage_median_lfc
+triptolide,natural_phytochemical,omtriptolide,BRD-K00003212-001-01-9,2.5,892,-6.229,-9.658,96.4,92.4,Soft Tissue,-7.613
+plumbagin,natural_phytochemical,plumbagin,BRD-K36137799-001-06-9,2.5,887,-0.295,-0.906,7.3,0.8,Cervix,-0.506
+epigallocatechin,natural_phytochemical,epigallocatechin-(-),BRD-K27529556-001-04-9,2.5,887,-0.094,-0.567,2.3,0.2,Cervix,-0.282
+fisetin,natural_phytochemical,fisetin,BRD-K31836715-001-06-8,2.5,892,-0.037,-0.658,3.5,0.3,Bone,-0.468
+ascorb,vitamin_supplement,sodium-ascorbate,BRD-A67265925-236-02-6,2.5,892,-0.021,-0.479,1.6,0.1,Esophagus/Stomach,-0.134
