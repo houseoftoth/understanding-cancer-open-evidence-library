@@ -1,0 +1,46 @@
+ModelID,CellLineName,StrippedCellLineName,OncotreeSubtype,Sex,PrimaryOrMetastasis,KRAS_mut,KRAS_variant,TP53_mut,CDKN2A_mut,SMAD4_mut,RNF43_mut,ARID1A_mut,BRAF_mut,MTAP_expr,MTAP_low
+ACH-000022,PA-TU-8988S,PATU8988S,Pancreatic Adenocarcinoma,Female,Metastatic,True,p.G12V,True,False,False,False,False,False,3.1292830169449664,False
+ACH-000023,PA-TU-8988T,PATU8988T,Pancreatic Adenocarcinoma,Female,Metastatic,True,p.G12V,True,False,False,False,False,False,4.547819956577703,False
+ACH-000042,Panc 02.03,PANC0203,Pancreatic Adenocarcinoma,Female,Primary,True,p.G12D,True,True,True,False,True,False,4.439623137557117,False
+ACH-000060,Panc 10.05,PANC1005,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12D,True,False,False,False,False,False,6.330737650206952,False
+ACH-000085,T3M-4,T3M4,Pancreatic Adenocarcinoma,Male,Primary,True,p.Q61H,True,False,False,False,False,False,5.1001366712854495,False
+ACH-000093,Panc 05.04,PANC0504,Pancreatic Adenocarcinoma,Female,Primary,True,p.G12D,False,False,False,False,False,False,3.990954860396993,False
+ACH-000094,HPAF-II,HPAFII,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12D,True,True,False,True,False,False,7.236301266827087,False
+ACH-000114,SU.86.86,SU8686,Pancreatic Adenocarcinoma,Female,Metastatic,True,p.G12D,True,False,False,False,False,False,0.2141248053528473,True
+ACH-000118,HUP-T3,HUPT3,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12R,True,False,False,False,False,False,0.0426443374084937,True
+ACH-000138,CFPAC-1,CFPAC1,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12V,True,False,False,False,False,False,4.795455272044121,False
+ACH-000139,Panc 03.27,PANC0327,Pancreatic Adenocarcinoma,Female,Primary,True,p.G12V,False,False,False,False,False,False,4.832890014164741,False
+ACH-000155,SW 1990,SW1990,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12D,True,False,False,False,False,False,3.7147950111181625,False
+ACH-000164,PANC-1,PANC1,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12D,True,False,False,False,False,False,1.5058909297299574,False
+ACH-000178,Hs 766T,HS766T,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.Q61H,False,True,False,False,True,False,6.279099802133753,False
+ACH-000213,HUP-T4,HUPT4,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12V,True,False,False,False,False,False,0.1243281350022017,True
+ACH-000222,AsPC-1,ASPC1,Pancreatic Adenocarcinoma,Female,Metastatic,True,p.G12D,True,True,True,True,True,False,4.689858236319245,False
+ACH-000235,Panc 04.03,PANC0403,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12D,True,True,False,False,False,False,4.87528859822269,False
+ACH-000243,DAN-G,DANG,Pancreatic Adenocarcinoma,Female,Primary,True,p.G12V,True,False,True,False,False,False,0.0285691521967709,True
+ACH-000265,KP-4,KP4,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12D,False,False,False,False,False,False,0.1505596765753814,True
+ACH-000266,SNU-213,SNU213,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12V,True,True,True,False,False,False,4.2712762591759255,False
+ACH-000281,KP-2,KP2,Pancreatic Adenocarcinoma,Female,Primary,True,p.G12R,True,False,True,False,False,False,4.019701914442548,False
+ACH-000307,PK-1,PK1,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12D,True,False,False,False,False,False,5.06177619758669,False
+ACH-000320,PSN1,PSN1,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12R,True,False,False,False,False,False,0.8237493603082727,True
+ACH-000332,YAPC,YAPC,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12V,True,False,True,False,False,False,5.419538891513785,False
+ACH-000354,Capan-1,CAPAN1,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12V,True,False,True,False,False,False,0.070389327891398,True
+ACH-000417,Panc 08.13,PANC0813,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12D,False,False,True,False,False,False,7.163096138436012,False
+ACH-000468,PK-45H,PK45H,Pancreatic Adenocarcinoma,Unknown,Primary,True,p.G12D,False,False,False,False,False,False,0.01435529297707,True
+ACH-000502,TCC-PAN2,TCCPAN2,Pancreatic Adenocarcinoma,Female,Metastatic,True,p.G12R,True,False,True,False,False,False,0.1763227726404628,True
+ACH-000517,SNU-410,SNU410,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12D,True,False,False,False,False,False,0.0,True
+ACH-000535,BxPC-3,BXPC3,Pancreatic Adenocarcinoma,Female,Primary,False,WT,True,False,False,False,False,True,0.1505596765753814,True
+ACH-000599,PA-TU-8902,PATU8902,Pancreatic Adenocarcinoma,Female,Primary,True,p.G12V,True,False,False,False,True,False,5.822220271621528,False
+ACH-000601,MIA PaCa-2,MIAPACA2,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12C,True,False,False,False,True,False,0.2868811477881615,True
+ACH-000652,SUIT-2,SUIT2,Pancreatic Adenocarcinoma,Male,Metastatic,True,p.G12D,True,True,False,False,True,False,7.508190930557153,False
+ACH-001098,KCI-MOH1,KCIMOH1,Pancreatic Adenocarcinoma,Female,Primary,True,p.G12D,True,True,True,False,True,False,5.914803677251784,False
+ACH-001107,KP-1N,KP1N,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12D,True,False,False,False,False,False,,False
+ACH-001353,JOPACA-1,JOPACA1,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12V,True,False,False,False,True,False,2.933572638261024,False
+ACH-001375,PACADD-119,PACADD119,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12A,True,False,False,False,False,False,0.0565835283663675,True
+ACH-001377,PACADD-137,PACADD137,Pancreatic Adenocarcinoma,Female,Primary,False,WT,False,True,False,True,True,False,4.155425431747197,False
+ACH-001379,PACADD-161,PACADD161,Pancreatic Adenocarcinoma,Female,Metastatic,True,p.G12V,True,False,False,False,True,False,5.365972427593384,False
+ACH-001380,PACADD-165,PACADD165,Pancreatic Adenocarcinoma,Male,Metastatic,False,WT,True,False,False,False,True,False,3.6926503700355298,False
+ACH-001382,PACADD-188,PACADD188,Pancreatic Adenocarcinoma,Female,Metastatic,True,p.G12D,True,True,False,False,False,False,4.975446765640962,False
+ACH-001999,950-5-BIK,9505BIK,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12V,True,True,True,False,False,False,6.651625783920642,False
+ACH-002039,PK-8,PK8,Pancreatic Adenocarcinoma,Unknown,Metastatic,True,p.G12R,True,False,False,False,False,False,0.0,True
+ACH-002186,PL4,PL4,Pancreatic Adenocarcinoma,Unknown,Primary,True,p.G12D,True,False,False,False,False,False,,False
+ACH-002672,MAPAC-HS-77,MAPACHS77,Pancreatic Adenocarcinoma,Male,Primary,True,p.G12V,True,True,False,False,False,False,6.348374075191163,False

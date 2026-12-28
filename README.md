@@ -15,7 +15,9 @@
 - **Supporting yourself or someone who was just diagnosed?** Go straight to [4. How cancer is diagnosed](guide/04-diagnosis.md), [5. Treatments](guide/05-treatments.md), [6. Cancer emergencies](guide/06-emergencies.md), and [7. Patients and caregivers](guide/07-patients-and-caregivers.md).
 - **Looking for prevention, screening, diet, or lifestyle guidance?** Read [3. Prevention and screening](guide/03-prevention-and-screening.md) and [8. Lifestyle and nutrition](guide/08-lifestyle-and-nutrition.md).
 - **Interested in childhood, teen, and young adult cancer or AI research?** Read [10. Children, adolescents, and young adults](guide/10-children-and-young-adults.md).
-- **Want original, reproducible cancer data analysis?** Read our [Pan-Cancer Survival Epistasis Audit & Pediatric/AYA Actionable Gap Study](analysis/README.md) (4 public cBioPortal cohorts, 66,324 sequenced samples, full Python code & figures).
+- **Want original, reproducible cancer data analysis?**
+  - [Pancreatic Cancer (PDAC) Weak-Spots & Candidate Treatments Study](pancreatic-cancer-study/README.md) (DepMap 24Q4 CRISPR, PRISM 24Q2, Sanger GDSC1/GDSC2, Human Protein Atlas + GTEx safety, TCGA-PAAD, ClinicalTrials.gov)
+  - [Pan-Cancer Survival Epistasis Audit & Pediatric/AYA Actionable Gap Study](analysis/README.md) (4 public cBioPortal cohorts, 66,324 sequenced samples, full Python code & figures)
 - **Want to check our sources, errors caught, or suggest a fix?** Read [accuracy-review.md](accuracy-review.md), [references.md](references.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
@@ -43,6 +45,11 @@ Throughout the guide, claims are labeled so you can tell proven care apart from 
 ---
 
 ## What is inside every file
+
+### `pancreatic-cancer-study/` — Pancreatic cancer (PDAC) treatment-candidate study
+- [pancreatic-cancer-study/README.md](pancreatic-cancer-study/README.md) — Plain-English computational study combining DepMap 24Q4 CRISPR (45 PDAC vs. 1,131 other cancers), Broad PRISM 24Q2 (6,791 compounds), Sanger GDSC1/GDSC2, Human Protein Atlas + GTEx normal-tissue safety, TCGA-PAAD patient tumors, and ClinicalTrials.gov verification, plus a concrete wet-lab validation plan
+- [pancreatic-cancer-study/figures/](pancreatic-cancer-study/figures/) — 300 DPI plain-English figures showing genetic weak spots, independent drug validation, biomarker subgroups, and healthy-organ safety
+- [pancreatic-cancer-study/scripts/](pancreatic-cancer-study/scripts/) & [pancreatic-cancer-study/results/](pancreatic-cancer-study/results/) — Reproducible Python scripts and derived CSV summary tables
 
 ### `analysis/` — Original reproducible pan-cancer data analysis (66,324 samples)
 - [analysis/README.md](analysis/README.md) — Predefined co-mutation survival epistasis audit across MSK-IMPACT 50K (n = 43,609) and TCGA PanCancer Atlas (n = 9,691), plus a 4-cohort pediatric/AYA actionable target gap analysis (including DKFZ 2017 and MAPPYACTS 2022)
