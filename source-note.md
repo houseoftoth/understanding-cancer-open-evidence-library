@@ -5,19 +5,20 @@
 ## Supplied source material
 
 - **Textbook excerpts:** Eleven batches of medical and oncology textbook excerpts (plus a list of common pathogens in neutropenic cancer patients) were supplied on December 27, 2026. All eleven batches were retrieved and reviewed **in full**.
-- **Textbook identity and age:** No textbook title or edition was supplied, so no publisher or book title is named. Most citations in the excerpts date from roughly 2005 to 2015. Because oncology has advanced dramatically since 2015, every clinical claim was checked against current free authoritative sources.
+- **Textbook identity and age:** No textbook title or edition was supplied, so no publisher or book title is named. Most citations in the excerpts date from roughly 2005 to 2015. Because oncology has advanced significantly since 2015, clinical claims were reviewed against current free public cancer guidelines and underlying journal literature.
 - **Duplicates:** Repeated passages—including a full duplicate of the cancer risk-factors and carcinogen-metabolism batch—were deduplicated and reviewed once.
 - **Non-cancer material excluded:** Unrelated non-cancer textbook chapters (ear/nose disorders, benign pancreatitis, diverticulitis, inflammatory bowel disease, anorectal conditions, ureteral stones, and genital tuberculosis) were omitted except where they directly intersect with cancer risk or diagnosis.
 - **Original wording:** No textbook text, journal full text, tables, or figures are copied or closely paraphrased into this repository.
 
 ## Underlying journal reference verification
 
-All reference lists inside the complete supplied batches were extracted and deduplicated (**596 unique citations**; **131** clearly non-cancer citations skipped; **465** cancer-related citations prioritized) and checked systematically through free public APIs (**Europe PMC**, **PubMed**, and **PubMed Central**):
-- **13** free open-access PMC full texts retrieved and reviewed
-- **194** PubMed / Europe PMC abstracts retrieved and reviewed
-- **27** metadata-only records resolved (no indexed abstract/XML)
-- **231** unavailable or unretrieved (book chapters, monographs, non-open-access older citations, or items remaining after free API limits; no findings inferred from titles)
-- **8** published errata detected (**0 retractions** among resolved papers)
+All reference lists inside the complete supplied batches were extracted and deduplicated (**596 unique citations**; **131** clearly non-cancer citations skipped; **465** cancer-related citations prioritized) and checked systematically through free public APIs (**Europe PMC**, **NCBI PubMed**, **PubMed Central [PMC]**, and **Crossref**):
+- **458 of 465 (98.5%)** cancer-related citations resolved
+- **42** free open-access PMC full texts retrieved and reviewed
+- **355** PubMed / Europe PMC / Crossref abstracts retrieved and reviewed (41 of which also link to free open-access PMC full text for deeper reading)
+- **61** metadata-only records resolved (indexed in PubMed or Crossref/DOI without an indexed abstract)
+- **7** genuinely unavailable (5 print books/book chapters from 1983–2004, 1 pre-PubMed 1941 paper, and 1 1988 review; no findings inferred from titles)
+- **14** published errata detected (**0 retractions** across 432 PubMed-indexed citations)
 
 See the full linked ledger in [references.md](references.md).
 
@@ -35,4 +36,4 @@ See the full linked ledger in [references.md](references.md).
 - **American Cancer Society (ACS) 2024 modifiable risk-factor analysis (Islami et al., *CA: A Cancer Journal for Clinicians*, 2024)**
 - **Children's Oncology Group (COG) Long-Term Follow-Up Guidelines**
 
-Maintained by **Sasha Toth**.
+Maintained by **Sasha Toth**. Shared under [CC BY 4.0](LICENSE).

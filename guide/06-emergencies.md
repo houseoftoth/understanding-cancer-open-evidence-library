@@ -81,6 +81,14 @@ A tumor blocks the small or large intestine (colorectal cancer accounts for roug
 - **Severe uncontrolled bleeding** (vomiting blood, coughing blood, heavy rectal or vaginal bleeding)
 - **Tumor lysis syndrome (TLS):** rapid breakdown of cancer cells releasing dangerous levels of potassium, phosphate, and uric acid that can cause acute kidney failure and fatal heart arrhythmias. Historically seen mostly in fast-growing blood cancers, TLS is now recognized across a wider range of **solid tumors** as systemic therapies have become more potent ([PMC3544586](https://pmc.ncbi.nlm.nih.gov/articles/PMC3544586/)).
 
+## Additional emergency nuances from reviewed open-access literature
+
+**From reviewed open-access PMC full texts ([references.md](../references.md)):**
+
+- **Tumor lysis syndrome (TLS) lab & safety precautions:** When patients receive rasburicase to lower dangerously high uric acid, blood tubes for uric acid testing must be placed on **ice immediately** to prevent ongoing breakdown in the tube and falsely low lab results; additionally, rasburicase must be avoided in patients with **G6PD deficiency** because of severe hemolysis and methemoglobinemia risk ([Howard et al., *NEJM* 2011, PMC3437249](https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/), 2018 erratum logged).
+- **Acute promyelocytic leukemia (APL) with very high white blood cell counts (hyperleukocytosis):** Presenting with a white blood cell count of 50 × 10⁹/L or higher carries elevated early mortality within the first 4 weeks (24% vs. 9% in a 242-patient cohort), underscoring why rapid specialist hematology care and modern targeted differentiation therapy (ATRA/ATO-based regimens, managed strictly by oncology specialists—no dosing listed here) are critical ([PMC4323735](https://pmc.ncbi.nlm.nih.gov/articles/PMC4323735/)).
+- **Spinal metastases without cord compression:** In a Phase 1–2 clinical study using validated patient-reported outcome tools, stereotactic body radiation therapy (SBRT) significantly reduced pain and symptom burden in patients with spinal metastases who did not have spinal cord compression ([PMC3605896](https://pmc.ncbi.nlm.nih.gov/articles/PMC3605896/)).
+
 ---
 
 **Next:** [7. Patients and caregivers](07-patients-and-caregivers.md)

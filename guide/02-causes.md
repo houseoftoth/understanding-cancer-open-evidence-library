@@ -93,6 +93,7 @@ The International Agency for Research on Cancer (IARC) rates **strength of evide
 - **Group 2A:** Probably carcinogenic to humans (limited human evidence, strong animal/mechanistic evidence — e.g., red meat, perchloroethylene, night-shift work).
 - **Group 2B:** Possibly carcinogenic to humans (limited evidence — e.g., pickled vegetables, some industrial chemicals).
 - **Group 3:** Not classifiable as to carcinogenicity to humans (inadequate evidence — e.g., saccharin, coffee). *Group 3 does not automatically mean proven safe; it means evidence is insufficient.*
+- **Hexavalent chromium [Cr(VI)] in drinking water (from reviewed open-access literature):** Reviewed toxicology evidence shows hexavalent chromium acts via DNA-reactive mutagenesis with incomplete stomach detoxification at environmental exposure levels ([PMC3196244](https://pmc.ncbi.nlm.nih.gov/articles/PMC3196244/)).
 - *(Note: IARC **retired Group 4** in 2019. Any textbook still listing Group 4 is outdated.)*
 
 ---

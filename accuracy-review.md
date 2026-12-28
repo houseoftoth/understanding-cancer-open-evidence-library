@@ -54,3 +54,9 @@ Every batch of supplied textbook excerpts was reviewed in full to catch factual 
 - Several excerpts started or ended mid-word (for example, "ancreatitis" and "ulmonary").
 - Multiple passages were pasted twice, including the entire risk-factors and carcinogen-metabolism batch.
 - Unrelated non-cancer textbook chapters were mixed into the early batches and excluded from the cancer guide.
+
+## Underlying journal literature audit (465 cancer-related citations)
+
+- **458 of 465 (98.5%)** cancer-related citations were resolved via Europe PMC, NCBI PubMed, PubMed Central (PMC), and Crossref (**42** free open-access PMC full texts retrieved and reviewed; **355** abstracts retrieved and reviewed; **61** metadata-only records resolved; **7** genuinely unavailable books or older archival papers).
+- **14 published errata** were detected across the 432 PubMed-indexed citations (including errata on Howard et al. 2011 *NEJM* tumor lysis syndrome review, Stone et al. 2012 *NEJM* paraneoplastic thrombocytosis, Peinado et al. 2012 *Nat Med* melanoma exosomes, TCGA 2012 *Nature* squamous cell lung cancer, Armaiz-Pena et al. 2013 *Nat Commun*, and nine others). All 14 are logged with links in [references.md](references.md).
+- **0 retractions** were detected among all 432 PubMed-indexed citations.

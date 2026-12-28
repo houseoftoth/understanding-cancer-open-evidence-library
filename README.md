@@ -1,54 +1,74 @@
 # Understanding Cancer: Open Evidence Library
 
-*Plain-language, open-source cancer reference.* Maintained by **Sasha Toth**.
+*A plain-language, open-source guide to cancer across all types.* Maintained by **Sasha Toth**.
 
-> **Educational only.** This guide is for learning—not medical advice, diagnosis, or treatment, and not a substitute for a qualified health professional. It includes **no medication doses**. If you think someone is having a medical emergency, call local emergency services immediately.
+> **Educational only — not medical advice.** This library is for learning and general information. It is not medical advice, diagnosis, or treatment, and it is not a substitute for care from a qualified doctor, oncologist, nurse, pharmacist, or registered dietitian. The author claims no medical credentials, and this guide includes **no medication doses**. **If you think someone is having a medical emergency, call local emergency services right away.**
+
+---
+
+## Start here (pick the path that fits you)
+
+- **Want the whole picture in 5 minutes?** Read our **4-page white paper**:
+  - [Download the 4-page PDF](whitepaper/cancer-whitepaper.pdf) (best for printing or sharing)
+  - [Read the 4-page Markdown version](whitepaper/cancer-whitepaper.md) (best on GitHub or mobile)
+- **New to cancer and want the basics?** Start with [1. Understanding cancer](guide/01-understanding-cancer.md) and [2. What causes cancer](guide/02-causes.md).
+- **Supporting yourself or someone who was just diagnosed?** Go straight to [4. How cancer is diagnosed](guide/04-diagnosis.md), [5. Treatments](guide/05-treatments.md), [6. Cancer emergencies](guide/06-emergencies.md), and [7. Patients and caregivers](guide/07-patients-and-caregivers.md).
+- **Looking for prevention, screening, diet, or lifestyle guidance?** Read [3. Prevention and screening](guide/03-prevention-and-screening.md) and [8. Lifestyle and nutrition](guide/08-lifestyle-and-nutrition.md).
+- **Interested in childhood, teen, and young adult cancer or AI research?** Read [10. Children, adolescents, and young adults](guide/10-children-and-young-adults.md).
+- **Want to check our sources, errors caught, or suggest a fix?** Read [accuracy-review.md](accuracy-review.md), [references.md](references.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
 
 ## What this project is
 
-This repository is a single, easy-to-read guide to **what cancer is, what causes it, how to lower risk, how it is diagnosed, what treatments cure or control it, what emergencies need immediate care, how to eat and live during treatment, and where the biggest open research questions lie.**
+This repository brings together one unified, plain-English guide covering **what cancer is, what causes it, how to lower risk, how it is diagnosed, what treatments cure or control it, which emergencies need immediate hospital care, how to eat and live during treatment, and where major open research questions remain.**
 
-Instead of splitting into dozens of separate cancer-type manuals, everything is unified so any patient, caregiver, student, or curious reader can find clear, survival-relevant facts fast. Every claim has been cross-checked against current free authoritative sources (NCI, IARC, WCRF, WHO, Canadian Cancer Society, USPSTF, COG) and underlying journal literature—and every error found in the supplied source material is logged openly.
+**Straight talk on cures:** There is **no single cure for all cancer**, because cancer is more than 100 different diseases that behave differently depending on where they start and which genes are broken. Many individual cancers *are* cured today, and many others can be controlled for years.
 
-**Straight talk on cures:** There is **no single cure for all cancer**, because cancer is more than 100 distinct diseases. Many individual cancers *are* cured today, and many others can be controlled for years.
+**How we checked the information:** Supplied medical textbook excerpts were reviewed against current free public cancer guidelines (including the National Cancer Institute, World Health Organization cancer agency, World Cancer Research Fund, Canadian Cancer Society, U.S. Preventive Services Task Force, and Children's Oncology Group) and **458 resolved underlying journal citations** out of 465 cancer-related references (42 reviewed in free open-access full text, 355 reviewed by abstract, and 61 resolved as metadata-only records). Every textbook error or outdated claim we caught—along with 14 published journal errata—is logged openly in [accuracy-review.md](accuracy-review.md) and [references.md](references.md).
 
-## Where to start
-
-- **New to cancer or trying to understand the basics?** Start with [1. Understanding cancer](guide/01-understanding-cancer.md) and [2. What causes cancer](guide/02-causes.md).
-- **Supporting yourself or someone just diagnosed?** Go straight to [4. How cancer is diagnosed](guide/04-diagnosis.md), [5. Treatments](guide/05-treatments.md), [6. Cancer emergencies](guide/06-emergencies.md), and [7. Patients and caregivers](guide/07-patients-and-caregivers.md).
-- **Looking for prevention, diet, or lifestyle guidance?** Read [3. Prevention and screening](guide/03-prevention-and-screening.md) and [8. Lifestyle and nutrition](guide/08-lifestyle-and-nutrition.md).
-- **Looking for pediatric, teen, or young adult cancer & AI research?** Read [10. Children, adolescents, and young adults](guide/10-children-and-young-adults.md).
-- **Want to verify our sources, errors caught, or submit a correction?** Check [accuracy-review.md](accuracy-review.md), [references.md](references.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
+---
 
 ## How to read the evidence labels
 
-- **Proven / standard of care:** backed by clinical trials and current guidelines (NCI, WCRF, IARC, Canadian Cancer Society, USPSTF, COG).
-- **From supplied excerpts (checked):** drawn from reviewed oncology textbook excerpts, rewritten in original wording and corrected where outdated.
-- **Emerging research (not a proven cure):** active clinical trials or preclinical studies—not standard treatment yet.
-- **Unproven research proposal / hypothesis:** original, testable research ideas with explicit evidence, test plans, and limitations—never presented as proven cures.
+Throughout the guide, claims are labeled so you can tell proven care apart from early research:
+
+- **Proven / standard of care:** Backed by human clinical trials and current public cancer guidelines.
+- **From supplied excerpts (checked):** Drawn from reviewed oncology textbook excerpts, rewritten in original plain wording and updated where older text was wrong or outdated.
+- **Emerging research (not a proven cure):** Active clinical trials or lab/animal studies—not standard treatment yet.
+- **Unproven research proposal / hypothesis:** Original, testable research ideas with explicit test plans and limitations—never presented as proven cures.
 - **Author's stated position:** Sasha Toth's personal view on open science, industry incentives, and medical AI governance.
 
-## What every file and folder contains
+---
+
+## What is inside every file
+
+### `whitepaper/` — The 4-page executive overview
+- [whitepaper/cancer-whitepaper.pdf](whitepaper/cancer-whitepaper.pdf) — Printable 4-page white paper on what cancer is and how we cure, control, and prevent it
+- [whitepaper/cancer-whitepaper.md](whitepaper/cancer-whitepaper.md) — Plain-text Markdown version of the 4-page white paper
 
 ### `guide/` — The unified 10-part cancer guide
-1. [01-understanding-cancer.md](guide/01-understanding-cancer.md) — What cancer is, mutations & epigenetics, grade vs. stage (TNM), tumor microenvironment, paraneoplastic syndromes
-2. [02-causes.md](guide/02-causes.md) — Specific avoidable & unavoidable causes, carcinogen metabolism (Phase I/II), DNA repair syndromes, IARC groups
-3. [03-prevention-and-screening.md](guide/03-prevention-and-screening.md) — What lowers risk, cancer-preventing vaccines, proven screening guidelines, supplement pitfalls
-4. [04-diagnosis.md](guide/04-diagnosis.md) — Red-flag warning signs, imaging, biopsy, pathology, biomarker testing, liquid biopsies (ctDNA/CTCs)
-5. [05-treatments.md](guide/05-treatments.md) — The 7 proven treatment pillars (including modern targeted therapy & immunotherapy), why treatment fails, emerging research
-6. [06-emergencies.md](guide/06-emergencies.md) — Urgent life-threatening complications: febrile neutropenia (+ common pathogens), hypercalcemia, spinal cord compression, tamponade, SVC syndrome, blood clots, bowel obstruction, tumor lysis syndrome
-7. [07-patients-and-caregivers.md](guide/07-patients-and-caregivers.md) — First steps, questions to ask, second opinions, clinical trials, palliative care, caregiver support
-8. [08-lifestyle-and-nutrition.md](guide/08-lifestyle-and-nutrition.md) — Prevention diet & exercise, eating during treatment, cachexia, honest checks on sugar/fasting/keto/supplements
-9. [09-conclusions.md](guide/09-conclusions.md) — Core evidence summary, Sasha Toth's open-science & AI position, and original testable research proposals (with evidence, test plans & limitations)
-10. [10-children-and-young-adults.md](guide/10-children-and-young-adults.md) — Pediatric & AYA survival, treatments, causes, late effects, fertility, Executive Order 14355, AI uses, and testable research proposals
+1. [01-understanding-cancer.md](guide/01-understanding-cancer.md) — What cancer is, genetic and epigenetic changes, tumor grade vs. stage, the tumor neighborhood, and distant body effects
+2. [02-causes.md](guide/02-causes.md) — Avoidable and unavoidable causes, how the body processes carcinogens, inherited DNA-repair risks, and how cancer-causing agents are classified
+3. [03-prevention-and-screening.md](guide/03-prevention-and-screening.md) — Proven ways to lower risk, cancer-preventing vaccines, screening tests that save lives, and supplement pitfalls
+4. [04-diagnosis.md](guide/04-diagnosis.md) — Warning signs to get checked, scans, biopsies, lab biomarker testing, and blood-based tumor DNA tests
+5. [05-treatments.md](guide/05-treatments.md) — The 7 proven treatment pillars (surgery, radiation, chemotherapy, hormone therapy, targeted drugs, immunotherapy, stem-cell transplant), why treatments fail, and emerging research
+6. [06-emergencies.md](guide/06-emergencies.md) — Life-threatening cancer emergencies that require urgent hospital care (including fever with low white blood cells, high blood calcium, spinal cord compression, and rapid tumor breakdown)
+7. [07-patients-and-caregivers.md](guide/07-patients-and-caregivers.md) — Practical first steps after a diagnosis, questions for your oncology team, second opinions, clinical trials, palliative care, and survivorship
+8. [08-lifestyle-and-nutrition.md](guide/08-lifestyle-and-nutrition.md) — Prevention diet vs. eating during active treatment, muscle loss (cachexia), safe physical activity, and straight answers on popular diet myths
+9. [09-conclusions.md](guide/09-conclusions.md) — What the evidence firmly supports today, major remaining bottlenecks, and testable research proposals
+10. [10-children-and-young-adults.md](guide/10-children-and-young-adults.md) — Childhood, teen, and young adult cancers, long-term survivorship, and artificial intelligence research (including Executive Order 14355)
 
-### Root files — Transparency, sources, and contributing
-- [accuracy-review.md](accuracy-review.md) — 40 verified errors, contradictions, typos, misnumbered citations, and outdated claims caught in the source excerpts
-- [references.md](references.md) — Linked journal reference ledger (full texts reviewed, abstracts reviewed, errata detected, and unavailable/skipped counts)
-- [source-note.md](source-note.md) — Full methodology, policy verification, and free authoritative sources used
-- [CONTRIBUTING.md](CONTRIBUTING.md) — How outside readers, researchers, and clinicians can submit corrections and evidence
-- [DISCLAIMER.md](DISCLAIMER.md) — Educational scope, medical safety, and no-dosing policy
+### Verification, transparency, and legal files
+- [accuracy-review.md](accuracy-review.md) — All 40 errors, contradictions, and outdated claims caught in the supplied textbook excerpts, plus journal errata summary
+- [references.md](references.md) — Complete linked evidence ledger for all 465 cancer-related journal citations (458 resolved, 42 full texts reviewed, 355 abstracts reviewed, 14 errata, 0 retractions)
+- [source-note.md](source-note.md) — How the supplied material and free public sources were reviewed and rewritten in original wording
+- [CONTRIBUTING.md](CONTRIBUTING.md) — How researchers, clinicians, patients, and editors can report errors or submit sourced updates
+- [DISCLAIMER.md](DISCLAIMER.md) — Full educational disclaimer
+- [LICENSE](LICENSE) — Creative Commons Attribution 4.0 International (**CC BY 4.0**) license
 
-## License
+---
 
-Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit **Sasha Toth**.
+## License & attribution
+
+This repository is maintained by **Sasha Toth** and shared under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE). You may share and adapt the text with attribution to Sasha Toth. No copyrighted textbook text or paywalled journal full text is included.
