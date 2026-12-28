@@ -1,0 +1,9 @@
+target,msk_pdac_pct,hla_I_alleles_bound_of_12,hla_II_alleles_bound_of_6,best_rank_epitope,best_rank_allele,best_rank,best_rank_mut_ic50_nM,best_rank_wt_ic50_nM,best_rank_selectivity_wt_over_mut,most_selective_epitope,most_selective_allele,most_selective_mut_ic50_nM,most_selective_ratio_wt_over_mut,binder_pairs,binder_pairs_with_selectivity_ge_3,iedb_experimental_assay_records,exact_human_self_matches,in_seven_target_panel
+KRAS G12D,38.53,4,6,GADGVGKSAL,HLA-C*08:02,0.17,474.3,25574.8,53.92,GADGVGKSAL,HLA-C*08:02,474.3,53.92,6,1,257,0,True
+KRAS G12V,28.94,4,5,VVGAVGVGK,HLA-A*11:01,0.19,38.8,83.4,2.15,AVGVGKSAL,HLA-B*07:02,855.4,9.43,6,1,484,0,True
+KRAS G12R,14.99,6,4,GARGVGKSAL,HLA-B*07:02,0.31,165.8,8946.0,53.94,GARGVGKSAL,HLA-B*07:02,165.8,53.94,10,5,47,3,False
+KRAS Q61H,4.54,3,2,ILDTAGHEEY,HLA-A*01:01,0.07,78.1,85.3,1.09,TAGHEEYSAM,HLA-B*35:01,1567.5,1.82,3,0,20,0,True
+TP53 R175H,5.31,1,0,MTEVVRHCPH,HLA-A*01:01,1.5,5523.9,10115.9,1.83,MTEVVRHCPH,HLA-A*01:01,5523.9,1.83,1,0,0,0,True
+TP53 R248W,2.2,8,3,WRPILTIITL,HLA-C*07:02,0.37,1166.2,1151.1,0.99,NWRPILTII,HLA-A*24:02,944.8,30.35,10,4,17,0,True
+TP53 R248Q,2.42,4,1,QRPILTIITL,HLA-B*07:02,0.56,419.2,96.1,0.23,SSCMGGMNQR,HLA-A*11:01,171.2,1.35,4,0,2,0,True
+TP53 R273H,2.76,3,1,FEVHVCACP,HLA-B*40:01,1.7,4179.5,4039.8,0.97,GRNSFEVHV,HLA-C*07:02,5285.7,1.33,3,0,0,0,True

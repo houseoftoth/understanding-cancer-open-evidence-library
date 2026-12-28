@@ -1,0 +1,5 @@
+cohort,counting,n_patients,NeoSafe7_n,NeoSafe7_pct,NeoSafe8_n,NeoSafe8_pct,G12R_without_any_NeoSafe7_target_n,G12R_without_any_NeoSafe7_target_pct,base_editable_hotspot_n,base_editable_hotspot_pct,DualLock_NeoSafe7_and_base_editable_n,DualLock_NeoSafe7_and_base_editable_pct,DualLock_NeoSafe8_and_base_editable_n,DualLock_NeoSafe8_and_base_editable_pct
+MSK_PDAC,first,2315,1730,74.73,2032,87.78,302,13.05,1205,52.05,1118,48.29,1147,49.55
+TCGA_PAAD,first,179,93,51.96,114,63.69,21,11.73,68,37.99,65,36.31,66,36.87
+MSK_PDAC,any_sample,2315,1730,74.73,2032,87.78,302,13.05,1205,52.05,1118,48.29,1147,49.55
+TCGA_PAAD,any_sample,179,93,51.96,114,63.69,21,11.73,68,37.99,65,36.31,66,36.87

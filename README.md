@@ -18,6 +18,7 @@
 - **Want original, reproducible cancer data analysis?**
   - [DOCK5 Pancreatic Cancer Target Follow-Up Study](dock5-pancreatic-cancer-study/README.md) (DepMap 24Q4 CRISPR, Project Achilles RNAi, CPTAC-PDAC proteomics, TCGA-PAAD, QCMG, Open Targets, ChEMBL, PDB 7DPA/8ZJ2)
   - [Pancreatic Cancer (PDAC) Weak-Spots & Candidate Treatments Study](pancreatic-cancer-study/README.md) (DepMap 24Q4 CRISPR, PRISM 24Q2, Sanger GDSC1/GDSC2, Human Protein Atlas + GTEx safety, TCGA-PAAD, ClinicalTrials.gov)
+  - [Selected Cancer Research: Vaccine, Gene Editing, and Two Overlooked Drugs](selected-cancer-research/README.md) (KRAS G12R self-match safety screen, seven-target vaccine and gene-editing proposal, AZD8330 and TAK-733 cell-line screen)
   - [Pan-Cancer Survival Epistasis Audit & Pediatric/AYA Actionable Gap Study](analysis/README.md) (4 public cBioPortal cohorts, 66,324 sequenced samples, full Python code & figures)
 - **Want to check our sources, errors caught, or suggest a fix?** Read [accuracy-review.md](accuracy-review.md), [references.md](references.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
 

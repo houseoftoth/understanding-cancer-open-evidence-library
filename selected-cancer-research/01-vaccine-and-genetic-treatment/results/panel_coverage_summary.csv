@@ -1,0 +1,5 @@
+cohort,n_patients,any_KRAS_pct,any_TP53_pct,KRAS_3_G12DVR_pct,KRAS_4_plusQ61H_pct,NeoSafe6_pct,NeoSafe8_pct,DSB_free_BaseEditable_hotspot_pct,DualLock_NeoSafe6_and_BaseEdit_pct,DualLock_NeoSafe8_and_BaseEdit_pct
+MSK_PDAC,2315,92.92,77.49,82.2,86.74,87.3,87.78,52.05,49.07,49.55
+TCGA_PAAD,179,65.36,59.78,59.78,63.13,63.13,63.69,37.99,36.31,36.87
+MSK_PanCancer,48179,17.08,45.34,9.94,10.56,13.25,15.58,15.63,8.58,10.92
+TCGA_PanCancer,10433,7.31,36.76,3.81,4.02,6.11,8.05,9.83,4.32,6.27

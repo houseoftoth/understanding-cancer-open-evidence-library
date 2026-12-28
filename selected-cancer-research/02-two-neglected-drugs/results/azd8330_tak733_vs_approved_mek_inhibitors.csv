@@ -1,0 +1,5 @@
+drug_name,moa,target,mean_pdac_lfc,delta_lfc,frac_pdac_killed_gt50pct,fdr_welch,ct_pdac_trials,ct_all_cancer_trials,pct_pdac_lines_over_half_signal_lost
+AZD8330,MEK INHIBITOR,MAP3K1,-1.964,-0.993,0.758,0.05965,0,1,75.8
+TAK-733,MEK INHIBITOR,MAP2K1,-1.895,-1.032,0.688,0.08849,0,2,68.8
+TRAMETINIB,MEK INHIBITOR,"MAP2K1, MAP2K2",-1.441,-0.877,0.727,0.0169,17,286,72.7
+COBIMETINIB,MEK INHIBITOR,MAP2K1,-1.811,-0.861,0.719,0.03059,8,106,71.9
