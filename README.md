@@ -15,6 +15,7 @@
 - **Supporting yourself or someone who was just diagnosed?** Go straight to [4. How cancer is diagnosed](guide/04-diagnosis.md), [5. Treatments](guide/05-treatments.md), [6. Cancer emergencies](guide/06-emergencies.md), and [7. Patients and caregivers](guide/07-patients-and-caregivers.md).
 - **Looking for prevention, screening, diet, or lifestyle guidance?** Read [3. Prevention and screening](guide/03-prevention-and-screening.md) and [8. Lifestyle and nutrition](guide/08-lifestyle-and-nutrition.md).
 - **Interested in childhood, teen, and young adult cancer or AI research?** Read [10. Children, adolescents, and young adults](guide/10-children-and-young-adults.md).
+- **Diagnosed with Hodgkin lymphoma, or supporting someone who was?** Read [11. Hodgkin lymphoma](guide/11-hodgkin-lymphoma.md).
 - **Want original, reproducible cancer data analysis?**
   - [DOCK5 Pancreatic Cancer Target Follow-Up Study](dock5-pancreatic-cancer-study/README.md) (DepMap 24Q4 CRISPR, Project Achilles RNAi, CPTAC-PDAC proteomics, TCGA-PAAD, QCMG, Open Targets, ChEMBL, PDB 7DPA/8ZJ2)
   - [Pancreatic Cancer (PDAC) Weak-Spots & Candidate Treatments Study](pancreatic-cancer-study/README.md) (DepMap 24Q4 CRISPR, PRISM 24Q2, Sanger GDSC1/GDSC2, Human Protein Atlas + GTEx safety, TCGA-PAAD, ClinicalTrials.gov)
@@ -73,7 +74,7 @@ Throughout the guide, claims are labeled so you can tell proven care apart from 
 - [whitepaper/cancer-whitepaper.pdf](whitepaper/cancer-whitepaper.pdf) — Printable 4-page white paper on what cancer is and how we cure, control, and prevent it
 - [whitepaper/cancer-whitepaper.md](whitepaper/cancer-whitepaper.md) — Plain-text Markdown version of the 4-page white paper
 
-### `guide/` — The unified 10-part cancer guide
+### `guide/` — The unified 11-part cancer guide
 1. [01-understanding-cancer.md](guide/01-understanding-cancer.md) — What cancer is, genetic and epigenetic changes, tumor grade vs. stage, the tumor neighborhood, and distant body effects
 2. [02-causes.md](guide/02-causes.md) — Avoidable and unavoidable causes, how the body processes carcinogens, inherited DNA-repair risks, and how cancer-causing agents are classified
 3. [03-prevention-and-screening.md](guide/03-prevention-and-screening.md) — Proven ways to lower risk, cancer-preventing vaccines, screening tests that save lives, and supplement pitfalls
@@ -84,6 +85,7 @@ Throughout the guide, claims are labeled so you can tell proven care apart from 
 8. [08-lifestyle-and-nutrition.md](guide/08-lifestyle-and-nutrition.md) — Prevention diet vs. eating during active treatment, muscle loss (cachexia), safe physical activity, and straight answers on popular diet myths
 9. [09-conclusions.md](guide/09-conclusions.md) — What the evidence firmly supports today, major remaining bottlenecks, and testable research proposals
 10. [10-children-and-young-adults.md](guide/10-children-and-young-adults.md) — Childhood, teen, and young adult cancers, long-term survivorship, and artificial intelligence research (including Executive Order 14355)
+11. [11-hodgkin-lymphoma.md](guide/11-hodgkin-lymphoma.md) — Hodgkin lymphoma types and subtypes, having more than one type at once, diagnosis and staging, treatments, outlook, survivorship, and questions for the oncology team
 
 ### Verification, transparency, and legal files
 - [accuracy-review.md](accuracy-review.md) — All 40 errors, contradictions, and outdated claims caught in the supplied textbook excerpts, plus journal errata summary
